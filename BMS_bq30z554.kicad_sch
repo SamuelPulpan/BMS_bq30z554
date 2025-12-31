@@ -6034,7 +6034,7 @@
 		)
 	)
 	(sheet
-		(at 222.25 113.03)
+		(at 118.11 109.22)
 		(size 27.94 44.45)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6050,7 +6050,7 @@
 		)
 		(uuid "2d8357f4-77cb-4de4-81d6-9e9c5bc64c8e")
 		(property "Sheetname" "BMS"
-			(at 222.25 112.3184 0)
+			(at 118.11 108.5084 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6059,7 +6059,7 @@
 			)
 		)
 		(property "Sheetfile" "bq30z554.kicad_sch"
-			(at 222.25 158.0646 0)
+			(at 118.11 154.2546 0)
 			(effects
 				(font
 					(size 1.27 1.27)
