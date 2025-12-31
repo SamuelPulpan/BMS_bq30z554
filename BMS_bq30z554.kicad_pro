@@ -477,26 +477,32 @@
       {
         "name": "P+",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 3,
+        "priority": 4,
         "schematic_color": "rgb(255, 0, 44)"
       },
       {
         "line_style": 0,
         "name": "P-",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 1,
+        "priority": 2,
         "schematic_color": "rgb(197, 201, 255)"
       },
       {
         "name": "data",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 0,
+        "priority": 1,
         "schematic_color": "rgb(97, 18, 255)"
+      },
+      {
+        "name": "drive",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgb(60, 204, 55)"
       },
       {
         "name": "sense",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 2,
+        "priority": 3,
         "schematic_color": "rgb(232, 83, 255)"
       }
     ],
@@ -505,8 +511,17 @@
     },
     "net_colors": null,
     "netclass_assignments": {
+      "/2ndOUT": [
+        "Default"
+      ],
       "/B+": [
         "P+"
+      ],
+      "/CHG": [
+        "drive"
+      ],
+      "/DSG": [
+        "drive"
       ],
       "/P+": [
         "P+"
