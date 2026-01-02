@@ -676,6 +676,28 @@
 			(embedded_fonts no)
 		)
 	)
+	(hierarchical_label "SRP"
+		(shape input)
+		(at 88.9 142.24 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4c1137bd-888a-4360-a7f0-be054fac6e7f")
+	)
+	(hierarchical_label "SRN"
+		(shape input)
+		(at 88.9 148.59 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9bd01edf-2c95-41d5-bd23-86ceece7079f")
+	)
 	(symbol
 		(lib_id "bq30z554:BQ30Z554DBT-R1")
 		(at 120.65 83.82 0)

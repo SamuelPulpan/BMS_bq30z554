@@ -517,14 +517,26 @@
       "/B+": [
         "P+"
       ],
+      "/BAT": [
+        "P+"
+      ],
       "/CHG": [
         "drive"
       ],
       "/DSG": [
         "drive"
       ],
+      "/GPIO": [
+        "data"
+      ],
       "/P+": [
         "P+"
+      ],
+      "/SMBC": [
+        "data"
+      ],
+      "/SMBD": [
+        "data"
       ],
       "/VC1": [
         "sense"
@@ -537,6 +549,12 @@
       ],
       "/VC4": [
         "sense"
+      ],
+      "/VccR": [
+        "P+"
+      ],
+      "/~{PRES}": [
+        "data"
       ]
     },
     "netclass_patterns": [
