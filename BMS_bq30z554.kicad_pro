@@ -477,32 +477,38 @@
       {
         "name": "P+",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 4,
+        "priority": 5,
         "schematic_color": "rgb(255, 0, 44)"
       },
       {
         "line_style": 0,
         "name": "P-",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 2,
+        "priority": 3,
         "schematic_color": "rgb(197, 201, 255)"
       },
       {
         "name": "data",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 1,
+        "priority": 2,
         "schematic_color": "rgb(97, 18, 255)"
       },
       {
         "name": "drive",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 0,
+        "priority": 1,
         "schematic_color": "rgb(60, 204, 55)"
+      },
+      {
+        "name": "lPWR",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgb(255, 124, 172)"
       },
       {
         "name": "sense",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 3,
+        "priority": 4,
         "schematic_color": "rgb(232, 83, 255)"
       }
     ],
@@ -520,10 +526,34 @@
       "/BAT": [
         "P+"
       ],
+      "/BMS/PACK+": [
+        "P+"
+      ],
+      "/BMS/TS1": [
+        "sense"
+      ],
+      "/BMS/TS2": [
+        "sense"
+      ],
+      "/BMS/VC1": [
+        "sense"
+      ],
+      "/BMS/VC2": [
+        "sense"
+      ],
+      "/BMS/VC3": [
+        "sense"
+      ],
+      "/BMS/VC4": [
+        "sense"
+      ],
       "/CHG": [
         "drive"
       ],
       "/DSG": [
+        "drive"
+      ],
+      "/FUSEPIN": [
         "drive"
       ],
       "/GPIO": [
@@ -532,11 +562,32 @@
       "/P+": [
         "P+"
       ],
+      "/P-": [
+        "P-"
+      ],
+      "/PRECHG": [
+        "drive"
+      ],
+      "/PTC": [
+        "sense"
+      ],
+      "/REG25": [
+        "lPWR"
+      ],
+      "/REG33": [
+        "lPWR"
+      ],
       "/SMBC": [
         "data"
       ],
       "/SMBD": [
         "data"
+      ],
+      "/SRN": [
+        "sense"
+      ],
+      "/SRP": [
+        "sense"
       ],
       "/VC1": [
         "sense"
@@ -549,6 +600,9 @@
       ],
       "/VC4": [
         "sense"
+      ],
+      "/VCC": [
+        "P+"
       ],
       "/VccR": [
         "P+"
