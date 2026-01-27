@@ -113,7 +113,20 @@
   },
   "open_jobsets": [],
   "project": {
-    "files": []
+    "files": [
+      {
+        "name": "BMS_bq30z554.kicad_sch",
+        "open": true,
+        "window": {
+          "display": 1,
+          "maximized": false,
+          "pos_x": 0,
+          "pos_y": 30,
+          "size_x": 1920,
+          "size_y": 1050
+        }
+      }
+    ]
   },
   "schematic": {
     "selection_filter": {
