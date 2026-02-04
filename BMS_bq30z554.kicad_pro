@@ -592,6 +592,12 @@
       "/SRP": [
         "sense"
       ],
+      "/TS1": [
+        "sense"
+      ],
+      "/TS2": [
+        "sense"
+      ],
       "/VC1": [
         "sense"
       ],
