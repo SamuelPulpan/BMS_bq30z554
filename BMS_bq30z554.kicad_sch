@@ -5,6 +5,319 @@
 	(uuid "15669f0b-0baa-4be2-83d1-d169b9385c1f")
 	(paper "A4")
 	(lib_symbols
+		(symbol "AON:AON NMOS"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "Q"
+				(at -2.286 11.43 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "AONxxxx"
+				(at -2.032 14.224 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Package_DFN_QFN:AO_DFN-8-1EP_5.55x5.2mm_P1.27mm_EP4.12x4.6mm"
+				(at -3.048 -13.716 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "20V Vds, N-Channel MOSFET, DFN-8"
+				(at 3.556 -16.764 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "AON NMOS_0_1"
+				(polyline
+					(pts
+						(xy -1.016 1.905) (xy -1.016 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.016 0) (xy -3.81 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 2.286) (xy -0.508 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 0.508) (xy -0.508 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 -1.27) (xy -0.508 -2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 -1.778) (xy 2.032 -1.778) (xy 2.032 1.778) (xy -0.508 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.254 0) (xy 0.762 0.381) (xy 0.762 -0.381) (xy -0.254 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 0.381 0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 2.54) (xy 1.27 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.27 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 1.27 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -2.54) (xy 1.27 0) (xy -0.508 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.524 0.508) (xy 1.651 0.381) (xy 2.413 0.381) (xy 2.54 0.254)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.032 0.381) (xy 1.651 -0.254) (xy 2.413 -0.254) (xy 2.032 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "AON NMOS_1_1"
+				(pin input line
+					(at -6.35 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 1.27 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 1.27 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 1.27 -5.08 90)
+					(length 2.54)
+					(hide yes)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 1.27 -5.08 90)
+					(length 2.54)
+					(hide yes)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "BQ294xx:BQ29412DCTRG4"
 			(pin_names
 				(offset 0.254)
@@ -2243,25 +2556,26 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Diode:ESD5Zxx"
+		(symbol "Jumper:SolderJumper_2_Open"
 			(pin_numbers
 				(hide yes)
 			)
 			(pin_names
+				(offset 0)
 				(hide yes)
 			)
 			(exclude_from_sim no)
-			(in_bom yes)
+			(in_bom no)
 			(on_board yes)
-			(property "Reference" "D"
-				(at 0 2.54 0)
+			(property "Reference" "JP"
+				(at 0 2.032 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(property "Value" "ESD5Zxx"
+			(property "Value" "SolderJumper_2_Open"
 				(at 0 -2.54 0)
 				(effects
 					(font
@@ -2269,16 +2583,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Diode_SMD:D_SOD-523"
-				(at 0 -4.445 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/esd5z2.5t1-d.pdf"
+			(property "Footprint" ""
 				(at 0 0 0)
 				(effects
 					(font
@@ -2287,7 +2592,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "ESD Protection Diode, SOD-523"
+			(property "Datasheet" "~"
 				(at 0 0 0)
 				(effects
 					(font
@@ -2296,7 +2601,7 @@
 					(hide yes)
 				)
 			)
-			(property "ki_keywords" "esd tvs unidirectional diode"
+			(property "Description" "Solder Jumper, 2-pole, open"
 				(at 0 0 0)
 				(effects
 					(font
@@ -2305,7 +2610,7 @@
 					(hide yes)
 				)
 			)
-			(property "ki_fp_filters" "D?SOD?523*"
+			(property "ki_keywords" "solder jumper SPST"
 				(at 0 0 0)
 				(effects
 					(font
@@ -2314,22 +2619,19 @@
 					(hide yes)
 				)
 			)
-			(symbol "ESD5Zxx_0_1"
+			(property "ki_fp_filters" "SolderJumper*Open*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "SolderJumper_2_Open_0_1"
 				(polyline
 					(pts
-						(xy -1.27 -1.27) (xy -1.27 1.27) (xy -0.762 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy -1.27 0)
+						(xy -0.254 1.016) (xy -0.254 -1.016)
 					)
 					(stroke
 						(width 0)
@@ -2339,12 +2641,60 @@
 						(type none)
 					)
 				)
+				(arc
+					(start -0.254 -1.016)
+					(mid -1.2656 0)
+					(end -0.254 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -0.254 -1.016)
+					(mid -1.2656 0)
+					(end -0.254 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(arc
+					(start 0.254 1.016)
+					(mid 1.2656 0)
+					(end 0.254 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0.254 1.016)
+					(mid 1.2656 0)
+					(end 0.254 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
 				(polyline
 					(pts
-						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+						(xy 0.254 1.016) (xy 0.254 -1.016)
 					)
 					(stroke
-						(width 0.254)
+						(width 0)
 						(type default)
 					)
 					(fill
@@ -2352,11 +2702,11 @@
 					)
 				)
 			)
-			(symbol "ESD5Zxx_1_1"
+			(symbol "SolderJumper_2_Open_1_1"
 				(pin passive line
 					(at -3.81 0 0)
 					(length 2.54)
-					(name "K"
+					(name "A"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2374,7 +2724,7 @@
 				(pin passive line
 					(at 3.81 0 180)
 					(length 2.54)
-					(name "A"
+					(name "B"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2392,9 +2742,10 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Fuses:ITV5432"
+		(symbol "LittleFuse:ITV5432"
 			(pin_names
 				(offset 0)
+				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -2659,7 +3010,7 @@
 							)
 						)
 					)
-					(number ""
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2671,542 +3022,6 @@
 					(at 0 11.43 270)
 					(length 2.54)
 					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 0 -11.43 90)
-					(length 2.54)
-					(name "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 11.43 0 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "ITV5432_1"
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "F"
-				(at 5.588 5.842 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "ITV5432_1_0_1"
-				(polyline
-					(pts
-						(xy -8.89 0) (xy -8.128 0.762)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -6.604 -0.762) (xy -8.128 0.762)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -5.08 0.762) (xy -6.604 -0.762)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -5.08 0.762) (xy -3.556 -0.762)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.556 -0.762) (xy -2.794 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "ITV5432_1_1_1"
-				(polyline
-					(pts
-						(xy -2.794 0) (xy 0 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 8.89) (xy 0 7.62)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 7.62)
-					(mid 1.27 6.35)
-					(end 0 5.08)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 2.54)
-					(mid -1.27 3.81)
-					(end 0 5.08)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0 0.254) (xy 0 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 0)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type color)
-						(color 0 0 0 0)
-					)
-				)
-				(arc
-					(start 0 -5.08)
-					(mid -1.27 -3.81)
-					(end 0 -2.54)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 -5.08)
-					(mid 1.27 -6.35)
-					(end 0 -7.62)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -8.89) (xy 0 -7.62)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 8.89 0) (xy 0 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin input line
-					(at -11.43 0 0)
-					(length 2.54)
-					(name "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 0 11.43 270)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 0 -11.43 90)
-					(length 2.54)
-					(name "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 11.43 0 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Jumper:SolderJumper_2_Open"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom no)
-			(on_board yes)
-			(property "Reference" "JP"
-				(at 0 2.032 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "SolderJumper_2_Open"
-				(at 0 -2.54 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "~"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Solder Jumper, 2-pole, open"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "solder jumper SPST"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "SolderJumper*Open*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "SolderJumper_2_Open_0_1"
-				(polyline
-					(pts
-						(xy -0.254 1.016) (xy -0.254 -1.016)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -0.254 -1.016)
-					(mid -1.2656 0)
-					(end -0.254 1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -0.254 -1.016)
-					(mid -1.2656 0)
-					(end -0.254 1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(arc
-					(start 0.254 1.016)
-					(mid 1.2656 0)
-					(end 0.254 -1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0.254 1.016)
-					(mid 1.2656 0)
-					(end 0.254 -1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.254 1.016) (xy 0.254 -1.016)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "SolderJumper_2_Open_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "A"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3221,10 +3036,28 @@
 						)
 					)
 				)
-				(pin passive line
-					(at 3.81 0 180)
+				(pin input line
+					(at 0 -11.43 90)
 					(length 2.54)
-					(name "B"
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 11.43 0 180)
+					(length 2.54)
+					(name "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3531,322 +3364,6 @@
 						)
 					)
 					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Simulation_SPICE:NMOS"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "Q"
-				(at 5.08 1.27 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "NMOS"
-				(at 5.08 -1.27 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 5.08 2.54 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#cha_MOSFETs"
-				(at 0 -12.7 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "N-MOSFET transistor, drain/source/gate"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Sim.Device" "NMOS"
-				(at 0 -17.145 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Sim.Type" "VDMOS"
-				(at 0 -19.05 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Sim.Pins" "1=D 2=G 3=S"
-				(at 0 -15.24 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "transistor NMOS N-MOS N-MOSFET simulation"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "NMOS_0_1"
-				(polyline
-					(pts
-						(xy 0.254 1.905) (xy 0.254 -1.905)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.254 0) (xy -2.54 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 2.286) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 0.508) (xy 0.762 -0.508)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 -1.27) (xy 0.762 -2.286)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 -1.778) (xy 3.302 -1.778) (xy 3.302 1.778) (xy 0.762 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(circle
-					(center 1.651 0)
-					(radius 2.794)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 2.54) (xy 2.54 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.54 1.778)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(circle
-					(center 2.54 -1.778)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.794 0.508) (xy 2.921 0.381) (xy 3.683 0.381) (xy 3.81 0.254)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.302 0.381) (xy 2.921 -0.254) (xy 3.683 -0.254) (xy 3.302 0.381)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "NMOS_1_1"
-				(pin input line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "G"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 5.08 270)
-					(length 2.54)
-					(name "D"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 -5.08 90)
-					(length 2.54)
-					(name "S"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4703,6 +4220,342 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Transistor_FET:DMN3008SFG"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "Q"
+				(at 5.08 1.905 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "DMN3008SFG"
+				(at 5.08 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_SON:Diodes_PowerDI3333-8"
+				(at 5.08 -1.905 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.diodes.com/assets/Datasheets/DMN3008SFG.pdf"
+				(at 5.08 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "Description" "17.6A Id, 30V Vds, N-Channel Power MOSFET, 4.4mOhm Ron, 86nC Qg (typ), PowerDI3333-8"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "N-Channel MOSFET"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Diodes*PowerDI3333*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "DMN3008SFG_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy 0.254 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 1.905) (xy 0.254 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 2.286) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 0.508) (xy 0.762 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.27) (xy 0.762 -2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.778) (xy 3.302 -1.778) (xy 3.302 1.778) (xy 0.762 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 1.651 0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.794 0.508) (xy 2.921 0.381) (xy 3.683 0.381) (xy 3.81 0.254)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 0.381) (xy 2.921 -0.254) (xy 3.683 -0.254) (xy 3.302 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "DMN3008SFG_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(hide yes)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(hide yes)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:GND"
 			(power)
 			(pin_numbers
@@ -4979,6 +4832,12 @@
 		(uuid "1ae27a4e-2e45-4b1f-af7b-bebe1bf0992d")
 	)
 	(junction
+		(at 260.35 152.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2181cec1-2355-4d7e-9c04-bccdbf2e0dc3")
+	)
+	(junction
 		(at 50.8 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5007,12 +4866,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "34885115-9dc5-432a-a96c-3cb4cb716cf6")
-	)
-	(junction
-		(at 260.35 152.4)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3d1c7d85-9286-44a4-830c-445444a77fc5")
 	)
 	(junction
 		(at 184.15 142.24)
@@ -5087,12 +4940,6 @@
 		(uuid "575c32ca-61bb-4d01-aaaf-94f6d1dd4f83")
 	)
 	(junction
-		(at 120.65 66.04)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5e3a67a6-59f3-4ede-a80d-044635d3776a")
-	)
-	(junction
 		(at 134.62 133.35)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5123,6 +4970,18 @@
 		(uuid "73c1ad0e-fd5f-4d1d-980e-a017ed694a2c")
 	)
 	(junction
+		(at 110.49 167.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8fc8126a-cfdb-406e-86a5-c688fbc514de")
+	)
+	(junction
+		(at 120.65 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9bb6f22b-9b3d-4da6-9eb4-52605d1276ed")
+	)
+	(junction
 		(at 110.49 153.67)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5145,12 +5004,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "afb18374-0516-495f-b85b-8aaa6301b002")
-	)
-	(junction
-		(at 142.24 66.04)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b69b692f-1308-4932-b88c-f3f286bd9f04")
 	)
 	(junction
 		(at 212.09 58.42)
@@ -5187,12 +5040,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ca826303-f744-4bf3-bdbb-0773bbf09a0a")
-	)
-	(junction
-		(at 105.41 172.72)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cc09554e-b3c4-45cd-8b2c-822a7e3fe2bc")
 	)
 	(junction
 		(at 99.06 86.36)
@@ -5249,12 +5096,6 @@
 		(uuid "ed597250-d398-46e7-9d7b-7f246cf15853")
 	)
 	(junction
-		(at 110.49 172.72)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ef83bc5e-442e-4bbf-82e8-4dcfc98c804e")
-	)
-	(junction
 		(at 30.48 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5265,6 +5106,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f40e3436-7600-46f0-b056-4ce6854cbca7")
+	)
+	(junction
+		(at 142.24 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f8e19718-4027-4e6f-a7fb-a0e1099a9b02")
 	)
 	(junction
 		(at 30.48 86.36)
@@ -5473,16 +5320,6 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 165.1) (xy 110.49 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "19f6ded0-5b67-431f-a59c-50ed14587a1c")
-	)
-	(wire
-		(pts
 			(xy 262.89 111.76) (xy 270.51 111.76)
 		)
 		(stroke
@@ -5500,6 +5337,16 @@
 			(type default)
 		)
 		(uuid "1f340fca-b4e4-410e-91c7-0a74a0e84243")
+	)
+	(wire
+		(pts
+			(xy 121.92 168.91) (xy 121.92 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f404857-14c2-46de-948d-dc8f67c3c351")
 	)
 	(wire
 		(pts
@@ -5863,6 +5710,16 @@
 	)
 	(wire
 		(pts
+			(xy 121.92 167.64) (xy 110.49 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48b11edc-8ff5-4ecb-8a13-b1da97d31e42")
+	)
+	(wire
+		(pts
 			(xy 109.22 86.36) (xy 99.06 86.36)
 		)
 		(stroke
@@ -6097,7 +5954,7 @@
 			(xy 148.59 58.42) (xy 149.86 58.42)
 		)
 		(stroke
-			(width 0)
+			(width 0.635)
 			(type default)
 		)
 		(uuid "5cdf81a3-a7b0-46be-b107-e431cbc13989")
@@ -6207,7 +6064,7 @@
 			(xy 111.76 58.42) (xy 114.3 58.42)
 		)
 		(stroke
-			(width 0)
+			(width 0.635)
 			(type default)
 		)
 		(uuid "6b20342b-f9d7-4cb9-b4f5-621ca3657831")
@@ -6221,16 +6078,6 @@
 			(type default)
 		)
 		(uuid "6cd2dc34-0ac9-44d4-9dba-08906ef418e1")
-	)
-	(wire
-		(pts
-			(xy 100.33 184.15) (xy 100.33 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6f8165d3-8de8-4a74-b0cd-d175ef3f6a0a")
 	)
 	(wire
 		(pts
@@ -6297,20 +6144,10 @@
 			(xy 114.3 58.42) (xy 115.57 58.42)
 		)
 		(stroke
-			(width 0)
+			(width 0.635)
 			(type default)
 		)
 		(uuid "73d235d3-7d71-4d0f-94fa-23e6d0743faf")
-	)
-	(wire
-		(pts
-			(xy 105.41 172.72) (xy 105.41 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "740abd51-c366-43f5-90d1-ee3fdfac7bfa")
 	)
 	(wire
 		(pts
@@ -6347,7 +6184,7 @@
 			(xy 125.73 58.42) (xy 137.16 58.42)
 		)
 		(stroke
-			(width 0)
+			(width 0.635)
 			(type default)
 		)
 		(uuid "78672028-71f4-436c-9030-e8001bb93442")
@@ -6357,7 +6194,7 @@
 			(xy 147.32 58.42) (xy 148.59 58.42)
 		)
 		(stroke
-			(width 0)
+			(width 0.635)
 			(type default)
 		)
 		(uuid "78699bfe-a714-4b72-ab4a-efdc5b775399")
@@ -6404,7 +6241,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 172.72) (xy 110.49 175.26)
+			(xy 110.49 165.1) (xy 110.49 167.64)
 		)
 		(stroke
 			(width 0)
@@ -6491,16 +6328,6 @@
 			(type default)
 		)
 		(uuid "89d0cab6-05a6-4538-b952-66cb87589cfe")
-	)
-	(wire
-		(pts
-			(xy 105.41 184.15) (xy 100.33 184.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8a09f84b-0cdd-421a-bd7f-54cbeae8506c")
 	)
 	(wire
 		(pts
@@ -6614,13 +6441,13 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 186.69) (xy 105.41 184.15)
+			(xy 110.49 186.69) (xy 110.49 185.42)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9602fb0f-732e-4b1e-b4b9-7767f708fe59")
+		(uuid "96716924-6f8e-4386-86be-753e9a8bc63f")
 	)
 	(wire
 		(pts
@@ -6702,6 +6529,16 @@
 			(type default)
 		)
 		(uuid "a169fdda-a2c7-4a2e-8fa7-7553df9ce8b7")
+	)
+	(wire
+		(pts
+			(xy 121.92 185.42) (xy 121.92 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a1bc660c-91ba-4aaa-9cd9-6c3ca01de9dd")
 	)
 	(wire
 		(pts
@@ -6885,16 +6722,6 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 184.15) (xy 115.57 184.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b087ff92-81c7-4714-8cd6-47104026a913")
-	)
-	(wire
-		(pts
 			(xy 262.89 114.3) (xy 270.51 114.3)
 		)
 		(stroke
@@ -7016,6 +6843,16 @@
 	)
 	(wire
 		(pts
+			(xy 110.49 185.42) (xy 121.92 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bceeb949-8226-4102-b594-93d78582cfc7")
+	)
+	(wire
+		(pts
 			(xy 241.3 101.6) (xy 250.19 101.6)
 		)
 		(stroke
@@ -7063,16 +6900,6 @@
 			(type default)
 		)
 		(uuid "bfb1f9db-fff1-4158-9e17-c5cefb0ee34e")
-	)
-	(wire
-		(pts
-			(xy 110.49 186.69) (xy 110.49 184.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c00e2ddb-d281-4726-8ccf-6afc8e8b6f16")
 	)
 	(wire
 		(pts
@@ -7248,16 +7075,6 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 172.72) (xy 110.49 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cb2c6db5-d72e-4bcb-8538-08c7f6ac325d")
-	)
-	(wire
-		(pts
 			(xy 264.16 21.59) (xy 273.05 21.59)
 		)
 		(stroke
@@ -7420,7 +7237,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 165.1) (xy 105.41 172.72)
+			(xy 105.41 165.1) (xy 105.41 175.26)
 		)
 		(stroke
 			(width 0)
@@ -7530,16 +7347,6 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 184.15) (xy 115.57 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f1e2f525-31b5-4606-917a-e0e10194d189")
-	)
-	(wire
-		(pts
 			(xy 38.1 129.54) (xy 38.1 111.76)
 		)
 		(stroke
@@ -7567,16 +7374,6 @@
 			(type default)
 		)
 		(uuid "f6680036-8609-40f3-9933-f78a5dbd3e2d")
-	)
-	(wire
-		(pts
-			(xy 100.33 172.72) (xy 105.41 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f7012c17-acba-4139-8f03-6635ad46ec89")
 	)
 	(wire
 		(pts
@@ -7647,16 +7444,6 @@
 			(type default)
 		)
 		(uuid "fb1f332a-7f72-4197-bfa1-c8c7b9486b93")
-	)
-	(wire
-		(pts
-			(xy 149.86 26.67) (xy 149.86 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fcc06c6b-ab84-4ef3-ad51-056e6a058166")
 	)
 	(label "B+"
 		(at 181.61 78.74 270)
@@ -8988,7 +8775,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "03a4c0d4-87ff-457b-ad24-fc40855e1416")
-		(property "Reference" "TP7"
+		(property "Reference" "TP9"
 			(at 276.86 32.7024 0)
 			(effects
 				(font
@@ -9006,7 +8793,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.5mm"
 			(at 278.13 35.56 0)
 			(effects
 				(font
@@ -9039,7 +8826,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "TP7")
+					(reference "TP9")
 					(unit 1)
 				)
 			)
@@ -9055,7 +8842,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "062fc3db-cc1a-4915-ba7d-41ea291e2acb")
-		(property "Reference" "R39"
+		(property "Reference" "R17"
 			(at 151.13 60.9599 0)
 			(effects
 				(font
@@ -9073,7 +8860,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 150.368 62.23 90)
 			(effects
 				(font
@@ -9109,7 +8896,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "R39")
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -9125,7 +8912,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "064ed7f0-64b7-44b9-991e-280a859862e0")
-		(property "Reference" "R25"
+		(property "Reference" "R31"
 			(at 252.73 146.05 90)
 			(effects
 				(font
@@ -9141,7 +8928,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 252.73 154.178 90)
 			(effects
 				(font
@@ -9177,7 +8964,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "R25")
+					(reference "R31")
 					(unit 1)
 				)
 			)
@@ -9193,7 +8980,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0c3aff22-e68d-4b15-9d66-749f4d076199")
-		(property "Reference" "J1"
+		(property "Reference" "J10"
 			(at 276.86 114.2999 0)
 			(effects
 				(font
@@ -9211,7 +8998,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_EH_B4B-EH-A_1x04_P2.50mm_Vertical"
 			(at 275.59 116.84 0)
 			(effects
 				(font
@@ -9253,7 +9040,7 @@
 		(instances
 			(project ""
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "J1")
+					(reference "J10")
 					(unit 1)
 				)
 			)
@@ -9269,7 +9056,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0dfb94a5-5f00-4752-a9ff-8da746678afc")
-		(property "Reference" "R13"
+		(property "Reference" "R19"
 			(at 162.56 53.3399 0)
 			(effects
 				(font
@@ -9287,7 +9074,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 161.798 54.61 90)
 			(effects
 				(font
@@ -9323,7 +9110,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "R13")
+					(reference "R19")
 					(unit 1)
 				)
 			)
@@ -9339,7 +9126,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0f32f3f6-b73d-41f6-865e-6b09d613bbec")
-		(property "Reference" "R37"
+		(property "Reference" "R16"
 			(at 144.78 68.5799 0)
 			(effects
 				(font
@@ -9357,7 +9144,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 140.462 69.85 90)
 			(effects
 				(font
@@ -9393,7 +9180,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "R37")
+					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -9409,7 +9196,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "11fc37ec-8db4-4f4c-b8bb-90083ab61c8a")
-		(property "Reference" "R7"
+		(property "Reference" "R3"
 			(at 53.34 132.0799 0)
 			(effects
 				(font
@@ -9427,7 +9214,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 49.022 133.35 90)
 			(effects
 				(font
@@ -9463,7 +9250,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "R7")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -9478,7 +9265,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "16046b38-010d-4ce9-87aa-f2d7d80bd1cc")
-		(property "Reference" "C17"
+		(property "Reference" "C10"
 			(at 106.172 138.43 90)
 			(effects
 				(font
@@ -9532,7 +9319,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "C17")
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -9548,7 +9335,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "16804f0b-6489-41cc-b00d-860d6237201c")
-		(property "Reference" "J7"
+		(property "Reference" "J3"
 			(at 20.32 92.71 0)
 			(effects
 				(font
@@ -9564,7 +9351,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Wire:SolderWirePad_1x01_SMD_2x4mm"
 			(at 20.32 99.06 0)
 			(effects
 				(font
@@ -9597,7 +9384,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "J7")
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -9613,7 +9400,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1d2aba50-54b6-4ee7-a69f-09122f307887")
-		(property "Reference" "R12"
+		(property "Reference" "R26"
 			(at 184.15 86.3599 0)
 			(effects
 				(font
@@ -9631,7 +9418,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 179.832 87.63 90)
 			(effects
 				(font
@@ -9667,7 +9454,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "R12")
+					(reference "R26")
 					(unit 1)
 				)
 			)
@@ -9683,7 +9470,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1d7f0298-1ea9-4c83-bb77-dc104241096a")
-		(property "Reference" "J10"
+		(property "Reference" "J8"
 			(at 273.05 88.8999 0)
 			(effects
 				(font
@@ -9701,7 +9488,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 			(at 271.78 91.44 0)
 			(effects
 				(font
@@ -9737,105 +9524,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "J10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Simulation_SPICE:NMOS")
-		(at 175.26 50.8 270)
-		(mirror x)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "1ec8025a-ff53-42db-a688-5d7fc41b125c")
-		(property "Reference" "Q1"
-			(at 175.26 42.164 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "AON6752"
-			(at 175.26 44.45 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 177.8 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#cha_MOSFETs"
-			(at 162.56 50.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "N-MOSFET transistor, drain/source/gate"
-			(at 175.26 50.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" "NMOS"
-			(at 158.115 50.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Type" "VDMOS"
-			(at 156.21 50.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" "1=D 2=G 3=S"
-			(at 160.02 50.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "0b1bbd1c-9269-4c06-a37c-556463ab5698")
-		)
-		(pin "1"
-			(uuid "d7b999f1-31d4-417a-91da-54ed8f93b10e")
-		)
-		(pin "3"
-			(uuid "2d8d07dd-c07f-423c-a733-b2e1b352f24d")
-		)
-		(instances
-			(project ""
-				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "Q1")
+					(reference "J8")
 					(unit 1)
 				)
 			)
@@ -9850,7 +9539,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "1fdd385d-97fd-4b76-9755-471f544704cd")
-		(property "Reference" "R23"
+		(property "Reference" "R13"
 			(at 113.03 161.29 90)
 			(effects
 				(font
@@ -9866,7 +9555,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 112.268 161.29 90)
 			(effects
 				(font
@@ -9902,7 +9591,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "R23")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -9918,7 +9607,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "269f8d62-88c4-459c-81f4-474c1169e294")
-		(property "Reference" "#FLG01"
+		(property "Reference" "#FLG02"
 			(at 50.8 46.355 0)
 			(effects
 				(font
@@ -9968,7 +9657,7 @@
 		(instances
 			(project ""
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "#FLG01")
+					(reference "#FLG02")
 					(unit 1)
 				)
 			)
@@ -9984,7 +9673,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "29ff2dfa-89a9-4ad8-ba59-554f4505666a")
-		(property "Reference" "R15"
+		(property "Reference" "R21"
 			(at 165.1 144.7799 0)
 			(effects
 				(font
@@ -10002,7 +9691,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 160.782 146.05 90)
 			(effects
 				(font
@@ -10038,7 +9727,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "R15")
+					(reference "R21")
 					(unit 1)
 				)
 			)
@@ -10053,7 +9742,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "2a860ee4-5504-4059-8a41-84a85440b116")
-		(property "Reference" "R26"
+		(property "Reference" "R1"
 			(at 25.4 15.24 90)
 			(effects
 				(font
@@ -10069,7 +9758,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 25.4 23.368 90)
 			(effects
 				(font
@@ -10105,7 +9794,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "R26")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -10121,7 +9810,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2aee6cb5-ec99-4585-89ff-e11104597cdb")
-		(property "Reference" "C1"
+		(property "Reference" "C6"
 			(at 102.87 78.7399 0)
 			(effects
 				(font
@@ -10175,105 +9864,7 @@
 		(instances
 			(project ""
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "C1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Simulation_SPICE:NMOS")
-		(at 120.65 60.96 270)
-		(mirror x)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "2c045415-cc46-4788-8780-e4ecb10b492c")
-		(property "Reference" "Q10"
-			(at 120.65 52.324 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "AON6752"
-			(at 120.65 54.61 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 123.19 55.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#cha_MOSFETs"
-			(at 107.95 60.96 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "N-MOSFET transistor, drain/source/gate"
-			(at 120.65 60.96 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" "NMOS"
-			(at 103.505 60.96 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Type" "VDMOS"
-			(at 101.6 60.96 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" "1=D 2=G 3=S"
-			(at 105.41 60.96 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "3b77f44a-ebdd-4cc8-88d6-27652c624f0b")
-		)
-		(pin "1"
-			(uuid "62a5011c-81d9-46dd-b80f-ef8ddbaf394c")
-		)
-		(pin "3"
-			(uuid "e0be7c02-25c5-438f-b3c0-baf40b73e8fb")
-		)
-		(instances
-			(project "BMS_bq30z554"
-				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "Q10")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -10289,7 +9880,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2d77ec8b-0705-42ad-b682-0aa5ce90e470")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR013"
 			(at 259.08 90.17 0)
 			(effects
 				(font
@@ -10339,7 +9930,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "#PWR022")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -10355,7 +9946,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2db17033-df46-4f83-9885-127adcb603a6")
-		(property "Reference" "R24"
+		(property "Reference" "R30"
 			(at 242.57 146.05 90)
 			(effects
 				(font
@@ -10371,7 +9962,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 242.57 154.178 90)
 			(effects
 				(font
@@ -10407,7 +9998,7 @@
 		(instances
 			(project ""
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "R24")
+					(reference "R30")
 					(unit 1)
 				)
 			)
@@ -10423,7 +10014,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3359b9dc-2c87-4e0b-a540-12400d1f2f3f")
-		(property "Reference" "C6"
+		(property "Reference" "C1"
 			(at 41.91 161.2899 0)
 			(effects
 				(font
@@ -10477,7 +10068,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "C6")
+					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -10492,7 +10083,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "34847c38-e726-49a0-b68c-b4fade19c4ef")
-		(property "Reference" "C14"
+		(property "Reference" "C18"
 			(at 192.786 21.082 90)
 			(effects
 				(font
@@ -10544,7 +10135,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "C14")
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -10560,7 +10151,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "34bcc549-fe21-49ce-9af8-0cdcd5cf7d0a")
-		(property "Reference" "J8"
+		(property "Reference" "J2"
 			(at 20.32 80.01 0)
 			(effects
 				(font
@@ -10576,7 +10167,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Wire:SolderWirePad_1x01_SMD_2x4mm"
 			(at 20.32 86.36 0)
 			(effects
 				(font
@@ -10609,7 +10200,83 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "J8")
+					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "AON:AON NMOS")
+		(at 200.66 49.53 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "36ffcdaf-0924-4b46-a02b-887d472c6ab8")
+		(property "Reference" "Q6"
+			(at 200.66 41.91 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AON6752"
+			(at 200.66 44.45 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_DFN_QFN:AO_DFN-8-1EP_5.55x5.2mm_P1.27mm_EP4.12x4.6mm"
+			(at 214.376 52.578 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "20V Vds, N-Channel MOSFET, DFN-8"
+			(at 217.424 45.974 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "1d6e3145-1fae-4974-ae1d-83594f6eed59")
+		)
+		(pin "2"
+			(uuid "6fa0d968-36ad-480f-96f3-fdb0dc9060ff")
+		)
+		(pin "5"
+			(uuid "c598a3a2-c781-4f9a-a484-cedc99f9daef")
+		)
+		(pin "4"
+			(uuid "8213b623-73d0-4aed-822b-bb4dd87b1bd7")
+		)
+		(pin "1"
+			(uuid "f1de65aa-38be-41aa-a130-05bc89231713")
+		)
+		(instances
+			(project "BMS_bq30z554"
+				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
+					(reference "Q6")
 					(unit 1)
 				)
 			)
@@ -10625,7 +10292,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3980d7a0-d4f5-4332-a125-9039df244ff4")
-		(property "Reference" "C19"
+		(property "Reference" "C20"
 			(at 267.97 66.0399 0)
 			(effects
 				(font
@@ -10679,7 +10346,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "C19")
+					(reference "C20")
 					(unit 1)
 				)
 			)
@@ -10694,7 +10361,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "3a8070e6-3d10-42e6-82b5-b54f902539d3")
-		(property "Reference" "C15"
+		(property "Reference" "C5"
 			(at 86.868 156.21 0)
 			(effects
 				(font
@@ -10748,7 +10415,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "C15")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -10764,7 +10431,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3e40a533-f7ec-42c8-a77f-def8b791836e")
-		(property "Reference" "C2"
+		(property "Reference" "C12"
 			(at 143.51 181.6099 0)
 			(effects
 				(font
@@ -10818,7 +10485,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "C2")
+					(reference "C12")
 					(unit 1)
 				)
 			)
@@ -10834,7 +10501,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4021d59b-6128-47c9-9590-6ae8aaa3e79e")
-		(property "Reference" "TP1"
+		(property "Reference" "TP4"
 			(at 179.07 70.8024 0)
 			(effects
 				(font
@@ -10852,7 +10519,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.5mm"
 			(at 180.34 73.66 0)
 			(effects
 				(font
@@ -10885,7 +10552,7 @@
 		(instances
 			(project ""
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "TP1")
+					(reference "TP4")
 					(unit 1)
 				)
 			)
@@ -10901,7 +10568,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "413b6346-a7eb-4e5c-acba-113ca8be76b5")
-		(property "Reference" "R19"
+		(property "Reference" "R18"
 			(at 157.48 20.32 90)
 			(effects
 				(font
@@ -10917,7 +10584,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric_Pad1.40x3.35mm_HandSolder"
 			(at 157.48 28.448 90)
 			(effects
 				(font
@@ -10953,7 +10620,7 @@
 		(instances
 			(project ""
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "R19")
+					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -10969,7 +10636,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4300d73b-e50a-463f-a673-7ec4afd52141")
-		(property "Reference" "C9"
+		(property "Reference" "C4"
 			(at 80.01 161.2899 0)
 			(effects
 				(font
@@ -11023,7 +10690,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "C9")
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -11039,7 +10706,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "43941b8b-b68c-4ff6-877c-efb4ba48e9b2")
-		(property "Reference" "J5"
+		(property "Reference" "J1"
 			(at 20.32 67.31 0)
 			(effects
 				(font
@@ -11055,7 +10722,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Amphenol:AMT0440080DB0000G"
 			(at 20.32 73.66 0)
 			(effects
 				(font
@@ -11088,15 +10755,14 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "J5")
+					(reference "J1")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_name "ITV5432_1")
-		(lib_id "Fuses:ITV5432")
+		(lib_id "LittleFuse:ITV5432")
 		(at 105.41 34.29 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -11104,7 +10770,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "4656e279-4f3f-4a05-99f5-f8bd1eafda9c")
-		(property "Reference" "F2"
+		(property "Reference" "F3"
 			(at 113.538 28.194 90)
 			(effects
 				(font
@@ -11120,7 +10786,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LittleFuse:ITV5432"
 			(at 105.41 34.29 0)
 			(effects
 				(font
@@ -11147,29 +10813,29 @@
 				(hide yes)
 			)
 		)
-		(pin ""
+		(pin "4"
 			(uuid "666b27d5-64ae-45ba-b792-958744d6b2c2")
 		)
-		(pin ""
+		(pin "1"
 			(uuid "a6956586-9d5c-4249-ae28-2082758adbd6")
 		)
-		(pin ""
+		(pin "3"
 			(uuid "541c4aa1-4e07-47fe-a679-77504a57a807")
 		)
-		(pin ""
+		(pin "2"
 			(uuid "b608abe3-7f5f-4476-8e55-0a9b270d4ba0")
 		)
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "F2")
+					(reference "F3")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Fuses:ITV5432")
+		(lib_id "LittleFuse:ITV5432")
 		(at 85.09 48.26 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -11177,7 +10843,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "4b5ab28e-3a27-49a1-a823-956c83527291")
-		(property "Reference" "F1"
+		(property "Reference" "F2"
 			(at 94.234 42.418 90)
 			(effects
 				(font
@@ -11193,7 +10859,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LittleFuse:ITV5432"
 			(at 85.09 48.26 0)
 			(effects
 				(font
@@ -11220,22 +10886,22 @@
 				(hide yes)
 			)
 		)
-		(pin ""
+		(pin "4"
 			(uuid "69cdffe2-00fd-4547-b3ec-00efd922f4fc")
 		)
-		(pin ""
+		(pin "1"
 			(uuid "0372a625-a9f6-4e23-8ffc-625bbf6015ee")
 		)
-		(pin ""
+		(pin "3"
 			(uuid "869b5252-c994-49fa-921b-4590dc5f1354")
 		)
-		(pin ""
+		(pin "2"
 			(uuid "3c4fae0e-e374-4000-bb6a-5d788d884d4e")
 		)
 		(instances
 			(project ""
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "F1")
+					(reference "F2")
 					(unit 1)
 				)
 			)
@@ -11251,7 +10917,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4d9beb3c-99bd-4d88-82e2-2a6b8b6d7e37")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR02"
 			(at 50.8 184.15 0)
 			(effects
 				(font
@@ -11301,7 +10967,84 @@
 		(instances
 			(project ""
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "#PWR01")
+					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "AON:AON NMOS")
+		(at 120.65 59.69 270)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "524537c7-bb24-4690-83d2-ec637f895343")
+		(property "Reference" "Q1"
+			(at 120.65 52.07 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AON6752"
+			(at 120.65 54.61 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_DFN_QFN:AO_DFN-8-1EP_5.55x5.2mm_P1.27mm_EP4.12x4.6mm"
+			(at 106.934 62.738 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 120.65 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "20V Vds, N-Channel MOSFET, DFN-8"
+			(at 103.886 56.134 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "777352ea-a81f-4245-8c44-528c7a905ec6")
+		)
+		(pin "2"
+			(uuid "5595693a-fcf3-465e-82ba-ed95bc4ebaff")
+		)
+		(pin "5"
+			(uuid "81513a12-7326-4399-8571-dcb2ce6e0b8e")
+		)
+		(pin "4"
+			(uuid "69e5eeaf-b02b-447d-b6f6-0e3152fa5798")
+		)
+		(pin "1"
+			(uuid "8c9dd2ca-347d-4951-b96b-a906509c8f58")
+		)
+		(instances
+			(project ""
+				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
+					(reference "Q1")
 					(unit 1)
 				)
 			)
@@ -11325,7 +11068,7 @@
 				)
 			)
 		)
-		(property "Value" "D"
+		(property "Value" "1N4148WS-V"
 			(at 255.27 59.69 0)
 			(effects
 				(font
@@ -11333,7 +11076,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-323"
 			(at 255.27 63.5 0)
 			(effects
 				(font
@@ -11421,7 +11164,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm"
 			(at 30.48 80.01 0)
 			(effects
 				(font
@@ -11464,6 +11207,89 @@
 		)
 	)
 	(symbol
+		(lib_id "Transistor_FET:DMN3008SFG")
+		(at 137.16 142.24 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5aabbd47-164b-4fcc-86e8-4efc4735979f")
+		(property "Reference" "Q2"
+			(at 130.81 140.9699 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "QM1830M3"
+			(at 130.81 143.5099 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_SON:Diodes_PowerDI3333-8"
+			(at 132.08 144.145 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/DMN3008SFG.pdf"
+			(at 132.08 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "17.6A Id, 30V Vds, N-Channel Power MOSFET, 4.4mOhm Ron, 86nC Qg (typ), PowerDI3333-8"
+			(at 137.16 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "4"
+			(uuid "34b440ee-53c6-4d63-9da4-94f811b9c6e0")
+		)
+		(pin "2"
+			(uuid "7673962e-c90b-4b89-a7b5-83911ad8d4b8")
+		)
+		(pin "3"
+			(uuid "3569c91a-632c-4897-a2db-953dbac5e6b5")
+		)
+		(pin "5"
+			(uuid "14f36cb6-9ce9-4747-b3a8-df1c214d94c8")
+		)
+		(pin "1"
+			(uuid "4cc9e290-7244-42ce-8860-a615304566a7")
+		)
+		(instances
+			(project ""
+				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
+					(reference "Q2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 35.56 33.02 0)
 		(unit 1)
@@ -11473,7 +11299,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5b8b8476-622c-4c79-97e9-270a7e0c1170")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR01"
 			(at 35.56 39.37 0)
 			(effects
 				(font
@@ -11523,7 +11349,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "#PWR012")
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
@@ -11538,7 +11364,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "5c4fd0bd-f934-4c64-ad5e-9d8ac32a88bf")
-		(property "Reference" "R38"
+		(property "Reference" "R14"
 			(at 108.712 61.468 0)
 			(effects
 				(font
@@ -11556,7 +11382,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 116.078 62.23 90)
 			(effects
 				(font
@@ -11592,7 +11418,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "R38")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -11608,7 +11434,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5c743138-0e91-45c9-bb8b-6700790cdc39")
-		(property "Reference" "C4"
+		(property "Reference" "C8"
 			(at 102.87 104.1399 0)
 			(effects
 				(font
@@ -11662,7 +11488,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "C4")
+					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -11678,7 +11504,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "60127f23-e512-416b-89f0-7236a36f6270")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR012"
 			(at 233.68 80.01 0)
 			(effects
 				(font
@@ -11728,7 +11554,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "#PWR08")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -11744,7 +11570,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "60e113f2-5604-43fc-9516-52854666b2e3")
-		(property "Reference" "C5"
+		(property "Reference" "C9"
 			(at 102.87 116.8399 0)
 			(effects
 				(font
@@ -11798,7 +11624,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "C5")
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -11814,7 +11640,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "62ce9ade-0501-40ee-90e8-ebbdb8312c90")
-		(property "Reference" "C7"
+		(property "Reference" "C2"
 			(at 54.61 161.2899 0)
 			(effects
 				(font
@@ -11868,7 +11694,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "C7")
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -11883,7 +11709,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "66341be0-8df5-43f2-a649-539e0bf170a7")
-		(property "Reference" "C13"
+		(property "Reference" "C16"
 			(at 181.356 21.082 90)
 			(effects
 				(font
@@ -11935,7 +11761,153 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "C13")
+					(reference "C16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "AON:AON NMOS")
+		(at 142.24 59.69 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "67103371-b239-4acd-8b2c-52d5efd73821")
+		(property "Reference" "Q3"
+			(at 142.24 52.07 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AON6752"
+			(at 142.24 54.61 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_DFN_QFN:AO_DFN-8-1EP_5.55x5.2mm_P1.27mm_EP4.12x4.6mm"
+			(at 155.956 62.738 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 142.24 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "20V Vds, N-Channel MOSFET, DFN-8"
+			(at 159.004 56.134 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "9a23f5aa-1e17-42e4-a95a-d6d1f86e9916")
+		)
+		(pin "2"
+			(uuid "c8b0389b-89e7-42f8-8a04-47e405ae2cb1")
+		)
+		(pin "5"
+			(uuid "cc50a14d-7f7a-48c8-b3be-01ff41734092")
+		)
+		(pin "4"
+			(uuid "1fdb7331-5ebc-4acc-8b39-680a00d07e79")
+		)
+		(pin "1"
+			(uuid "d6534086-b860-4429-8079-50de952b9176")
+		)
+		(instances
+			(project "BMS_bq30z554"
+				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
+					(reference "Q3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 110.49 171.45 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6ce08378-87bd-4f42-a59f-39542797c97d")
+		(property "Reference" "JP4"
+			(at 113.03 170.1799 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "SingleR"
+			(at 113.03 172.7199 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm"
+			(at 110.49 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 110.49 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 110.49 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "02906d76-8f28-4a91-bd89-a0755ff0fd23")
+		)
+		(pin "2"
+			(uuid "feaf6b5a-7d63-4199-ba10-4ab8cfe89243")
+		)
+		(instances
+			(project "BMS_bq30z554"
+				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
+					(reference "JP4")
 					(unit 1)
 				)
 			)
@@ -11951,7 +11923,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6d1a3fae-c4c7-4a30-84ee-cf4b55b6b365")
-		(property "Reference" "TP8"
+		(property "Reference" "TP10"
 			(at 276.86 39.0524 0)
 			(effects
 				(font
@@ -11969,7 +11941,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.5mm"
 			(at 278.13 41.91 0)
 			(effects
 				(font
@@ -12002,7 +11974,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "TP8")
+					(reference "TP10")
 					(unit 1)
 				)
 			)
@@ -12017,7 +11989,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "7161ef9c-3a5e-48a5-8010-673a896f74b3")
-		(property "Reference" "C20"
+		(property "Reference" "C19"
 			(at 212.09 162.052 90)
 			(effects
 				(font
@@ -12069,7 +12041,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "C20")
+					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -12085,7 +12057,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "71a73bf8-e3cc-450c-a4a0-e5e979c19bbc")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR05"
 			(at 99.06 130.81 0)
 			(effects
 				(font
@@ -12135,7 +12107,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "#PWR03")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -12151,7 +12123,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "71f1f70a-259a-491e-aaf1-21ade7c6ec95")
-		(property "Reference" "R18"
+		(property "Reference" "R29"
 			(at 236.22 66.0399 0)
 			(effects
 				(font
@@ -12169,7 +12141,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 235.458 67.31 90)
 			(effects
 				(font
@@ -12205,7 +12177,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "R18")
+					(reference "R29")
 					(unit 1)
 				)
 			)
@@ -12221,7 +12193,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "739392f4-67a0-472b-8cce-16a49834e34a")
-		(property "Reference" "Q4"
+		(property "Reference" "Q7"
 			(at 222.25 58.9914 0)
 			(effects
 				(font
@@ -12280,7 +12252,7 @@
 		(instances
 			(project ""
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "Q4")
+					(reference "Q7")
 					(unit 1)
 				)
 			)
@@ -12296,7 +12268,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "743f7ad7-728b-42b6-81e9-20db9795283a")
-		(property "Reference" "TP2"
+		(property "Reference" "TP6"
 			(at 204.47 70.8024 0)
 			(effects
 				(font
@@ -12314,7 +12286,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.5mm"
 			(at 205.74 73.66 0)
 			(effects
 				(font
@@ -12347,7 +12319,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "TP2")
+					(reference "TP6")
 					(unit 1)
 				)
 			)
@@ -12381,7 +12353,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm"
 			(at 30.48 92.71 0)
 			(effects
 				(font
@@ -12433,7 +12405,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7b246556-fbb8-41c0-90c5-07262726353d")
-		(property "Reference" "SW1"
+		(property "Reference" "SW2"
 			(at 212.09 144.78 0)
 			(effects
 				(font
@@ -12449,7 +12421,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
 			(at 212.09 147.32 0)
 			(effects
 				(font
@@ -12485,175 +12457,7 @@
 		(instances
 			(project ""
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "SW1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:ESD5Zxx")
-		(at 260.35 156.21 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7b509c4f-22b0-4117-8b8e-0b41c4069d16")
-		(property "Reference" "D6"
-			(at 262.89 154.9399 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "ESD5Zxx"
-			(at 262.89 157.4799 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-523"
-			(at 255.905 156.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/esd5z2.5t1-d.pdf"
-			(at 260.35 156.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "ESD Protection Diode, SOD-523"
-			(at 260.35 156.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "040f5c6f-1565-4a18-86a6-2e43c3db37e4")
-		)
-		(pin "1"
-			(uuid "44af0423-165e-45e2-8727-cd4f99a1c111")
-		)
-		(instances
-			(project "BMS_bq30z554"
-				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "D6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Simulation_SPICE:NMOS")
-		(at 137.16 142.24 0)
-		(mirror y)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "7c450e19-848f-4992-8542-5edd558b4e5b")
-		(property "Reference" "Q3"
-			(at 128.27 142.24 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TBD"
-			(at 130.81 142.24 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 132.08 139.7 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#cha_MOSFETs"
-			(at 137.16 154.94 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "N-MOSFET transistor, drain/source/gate"
-			(at 137.16 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" "NMOS"
-			(at 137.16 159.385 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Type" "VDMOS"
-			(at 137.16 161.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" "1=D 2=G 3=S"
-			(at 137.16 157.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "1ce9cad7-8a46-443a-8938-40b5bb74f13e")
-		)
-		(pin "1"
-			(uuid "d587a628-da4f-4784-9e0a-27532bd0eca9")
-		)
-		(pin "3"
-			(uuid "4740bbc6-3bb9-4e38-9798-5210449ea838")
-		)
-		(instances
-			(project "BMS_bq30z554"
-				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "Q3")
+					(reference "SW2")
 					(unit 1)
 				)
 			)
@@ -12678,7 +12482,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "D_Zener"
+		(property "Value" "BZT52H-C51"
 			(at 250.19 160.0199 90)
 			(effects
 				(font
@@ -12687,7 +12491,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
 			(at 247.65 158.75 0)
 			(effects
 				(font
@@ -12739,7 +12543,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "7d3cd2dd-5f91-4fc7-859c-d38d9aa2b2c9")
-		(property "Reference" "U2"
+		(property "Reference" "U1"
 			(at 143.256 104.14 0)
 			(effects
 				(font
@@ -12811,7 +12615,7 @@
 		(instances
 			(project ""
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "U2")
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -12827,7 +12631,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7f73b59a-f39a-41c2-a3c5-5c2abc54acf3")
-		(property "Reference" "C8"
+		(property "Reference" "C3"
 			(at 67.31 161.2899 0)
 			(effects
 				(font
@@ -12881,7 +12685,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "C8")
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -12897,7 +12701,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "82cb3861-d2be-4bfe-bd48-50c23badfcee")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR011"
 			(at 220.98 163.83 0)
 			(effects
 				(font
@@ -12947,7 +12751,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "#PWR014")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -12963,7 +12767,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "83e52670-5658-48ef-b44a-1cb94d15b578")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR010"
 			(at 189.23 105.41 0)
 			(effects
 				(font
@@ -13013,7 +12817,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "#PWR05")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -13029,7 +12833,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "84d54783-ea4f-40b7-b37f-2307a1a7c4ce")
-		(property "Reference" "SW2"
+		(property "Reference" "SW1"
 			(at 34.29 13.97 0)
 			(effects
 				(font
@@ -13045,7 +12849,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
 			(at 34.29 16.51 0)
 			(effects
 				(font
@@ -13081,7 +12885,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "SW2")
+					(reference "SW1")
 					(unit 1)
 				)
 			)
@@ -13097,7 +12901,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "888367a3-e9b1-4fef-8681-1cecd9d1619d")
-		(property "Reference" "R3"
+		(property "Reference" "R7"
 			(at 88.9 80.01 90)
 			(effects
 				(font
@@ -13113,7 +12917,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 88.9 88.138 90)
 			(effects
 				(font
@@ -13149,7 +12953,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "R3")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -13165,7 +12969,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8bb518f5-bda4-463f-826e-55db549db538")
-		(property "Reference" "R16"
+		(property "Reference" "R20"
 			(at 165.1 133.3499 0)
 			(effects
 				(font
@@ -13183,7 +12987,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 160.782 134.62 90)
 			(effects
 				(font
@@ -13219,7 +13023,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "R16")
+					(reference "R20")
 					(unit 1)
 				)
 			)
@@ -13235,7 +13039,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8d0b2627-d9fb-4dd6-b7fd-31060e65f5d3")
-		(property "Reference" "R21"
+		(property "Reference" "R25"
 			(at 184.15 36.8299 0)
 			(effects
 				(font
@@ -13253,7 +13057,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 183.388 38.1 90)
 			(effects
 				(font
@@ -13289,7 +13093,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "R21")
+					(reference "R25")
 					(unit 1)
 				)
 			)
@@ -13305,7 +13109,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "904ce3b9-b360-4c70-8a32-19798cb7b862")
-		(property "Reference" "R17"
+		(property "Reference" "R23"
 			(at 176.53 135.89 90)
 			(effects
 				(font
@@ -13321,7 +13125,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 176.53 144.018 90)
 			(effects
 				(font
@@ -13357,7 +13161,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "R17")
+					(reference "R23")
 					(unit 1)
 				)
 			)
@@ -13373,7 +13177,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "921da111-b5a1-4cd5-a2c7-b187b935e817")
-		(property "Reference" "C10"
+		(property "Reference" "C17"
 			(at 193.04 93.9799 0)
 			(effects
 				(font
@@ -13427,7 +13231,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "C10")
+					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -13443,7 +13247,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "93e569eb-c291-4a41-83bd-0a7243c2dbb0")
-		(property "Reference" "R6"
+		(property "Reference" "R2"
 			(at 40.64 132.0799 0)
 			(effects
 				(font
@@ -13461,7 +13265,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 36.322 133.35 90)
 			(effects
 				(font
@@ -13497,7 +13301,7 @@
 		(instances
 			(project ""
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "R6")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -13513,7 +13317,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9765574f-2b79-4a8f-81c8-cd336fda02cc")
-		(property "Reference" "Q5"
+		(property "Reference" "Q4"
 			(at 170.18 20.32 90)
 			(effects
 				(font
@@ -13529,7 +13333,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_TO_SOT_SMD:SC-59_Handsoldering"
 			(at 167.64 24.13 0)
 			(effects
 				(font
@@ -13595,7 +13399,7 @@
 		(instances
 			(project ""
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "Q5")
+					(reference "Q4")
 					(unit 1)
 				)
 			)
@@ -13611,7 +13415,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9c7ec4cd-b98c-412e-9ecc-9bcca6fdcd78")
-		(property "Reference" "R11"
+		(property "Reference" "R27"
 			(at 203.2 62.2299 0)
 			(effects
 				(font
@@ -13629,7 +13433,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 198.882 63.5 90)
 			(effects
 				(font
@@ -13665,7 +13469,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "R11")
+					(reference "R27")
 					(unit 1)
 				)
 			)
@@ -13681,7 +13485,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9c9ddcb3-49b6-4ac9-b2a0-f5abced2b184")
-		(property "Reference" "J6"
+		(property "Reference" "J4"
 			(at 20.32 105.41 0)
 			(effects
 				(font
@@ -13697,7 +13501,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Wire:SolderWirePad_1x01_SMD_2x4mm"
 			(at 20.32 111.76 0)
 			(effects
 				(font
@@ -13730,7 +13534,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "J6")
+					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -13746,7 +13550,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9d851d87-7a6b-4e63-9e3a-30f73d1681be")
-		(property "Reference" "R4"
+		(property "Reference" "R8"
 			(at 88.9 92.71 90)
 			(effects
 				(font
@@ -13762,7 +13566,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 88.9 100.838 90)
 			(effects
 				(font
@@ -13798,7 +13602,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "R4")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -13814,7 +13618,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9d9fdbea-0ce4-47f5-8c4c-0c0bf58d88a1")
-		(property "Reference" "R10"
+		(property "Reference" "R22"
 			(at 177.8 62.2299 0)
 			(effects
 				(font
@@ -13832,7 +13636,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 173.482 63.5 90)
 			(effects
 				(font
@@ -13868,7 +13672,7 @@
 		(instances
 			(project ""
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "R10")
+					(reference "R22")
 					(unit 1)
 				)
 			)
@@ -13884,7 +13688,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9df9723d-c94b-42b8-a422-71a54d9637fa")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR06"
 			(at 115.57 102.87 0)
 			(effects
 				(font
@@ -13934,7 +13738,74 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "#PWR02")
+					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 232.41 48.26 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9e63c2fd-3a47-419f-b8a4-9c6cce878752")
+		(property "Reference" "J11"
+			(at 234.95 46.9899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "P+"
+			(at 234.95 49.5299 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Amphenol:AMT0440080DB0000G"
+			(at 232.41 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 232.41 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 232.41 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "190ddf1c-a484-441c-b7c6-33543117ac28")
+		)
+		(instances
+			(project "BMS_bq30z554"
+				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
+					(reference "J11")
 					(unit 1)
 				)
 			)
@@ -13950,7 +13821,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9fe7ba30-61b5-4dc4-9d68-65cddb77bf70")
-		(property "Reference" "C18"
+		(property "Reference" "C13"
 			(at 143.51 189.2299 0)
 			(effects
 				(font
@@ -14004,7 +13875,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "C18")
+					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -14020,7 +13891,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a155b909-2f8d-4375-8ac4-90ca2e79f8e9")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR07"
 			(at 123.19 167.64 0)
 			(effects
 				(font
@@ -14070,7 +13941,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "#PWR010")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -14086,7 +13957,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a264e973-8dc5-4e2b-bdf4-95e5c08700f4")
-		(property "Reference" "R1"
+		(property "Reference" "R11"
 			(at 107.95 181.61 90)
 			(effects
 				(font
@@ -14094,7 +13965,7 @@
 				)
 			)
 		)
-		(property "Value" "0R01"
+		(property "Value" "CSSU2512FT10L0"
 			(at 107.95 184.15 90)
 			(effects
 				(font
@@ -14102,7 +13973,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_Shunt_Vishay_WSK2512_6332Metric_T2.21mm"
 			(at 107.95 179.578 90)
 			(effects
 				(font
@@ -14144,7 +14015,7 @@
 		(instances
 			(project ""
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "R1")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -14160,7 +14031,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a3d73028-0def-4c28-a2db-32deea77ead1")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR03"
 			(at 76.2 172.72 0)
 			(effects
 				(font
@@ -14210,7 +14081,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "#PWR04")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -14226,7 +14097,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a4f4954b-8ee4-4804-b238-214aab2adb16")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR014"
 			(at 259.08 97.79 0)
 			(effects
 				(font
@@ -14276,7 +14147,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "#PWR023")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -14291,7 +14162,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "a5fd600d-671d-49bc-b4b4-15c72f557ca6")
-		(property "Reference" "C16"
+		(property "Reference" "C11"
 			(at 129.032 155.702 0)
 			(effects
 				(font
@@ -14345,7 +14216,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "C16")
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -14361,7 +14232,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a68fd79c-c592-4914-94c7-e0854d5a8262")
-		(property "Reference" "TP9"
+		(property "Reference" "TP11"
 			(at 276.86 45.4024 0)
 			(effects
 				(font
@@ -14379,7 +14250,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.5mm"
 			(at 278.13 48.26 0)
 			(effects
 				(font
@@ -14412,7 +14283,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "TP9")
+					(reference "TP11")
 					(unit 1)
 				)
 			)
@@ -14428,7 +14299,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a9644ac6-c71f-4817-a162-ef6389badc6e")
-		(property "Reference" "TP10"
+		(property "Reference" "TP8"
 			(at 276.86 25.0824 0)
 			(effects
 				(font
@@ -14446,7 +14317,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.5mm"
 			(at 278.13 27.94 0)
 			(effects
 				(font
@@ -14479,7 +14350,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "TP10")
+					(reference "TP8")
 					(unit 1)
 				)
 			)
@@ -14495,7 +14366,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "aa3846de-2b7c-44b1-9b2e-461813d0786f")
-		(property "Reference" "J3"
+		(property "Reference" "J6"
 			(at 172.72 176.5299 0)
 			(effects
 				(font
@@ -14513,7 +14384,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Amphenol:AMT0440080DB0000G"
 			(at 170.18 177.8 0)
 			(effects
 				(font
@@ -14546,7 +14417,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "J3")
+					(reference "J6")
 					(unit 1)
 				)
 			)
@@ -14562,7 +14433,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ab151113-6e32-49c2-a3a1-2eb22ec0949d")
-		(property "Reference" "R8"
+		(property "Reference" "R4"
 			(at 66.04 132.0799 0)
 			(effects
 				(font
@@ -14580,7 +14451,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 61.722 133.35 90)
 			(effects
 				(font
@@ -14616,7 +14487,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "R8")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -14632,7 +14503,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ab9e5285-52aa-433e-855f-099527b99b98")
-		(property "Reference" "J9"
+		(property "Reference" "J7"
 			(at 273.05 81.2799 0)
 			(effects
 				(font
@@ -14650,7 +14521,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 			(at 271.78 83.82 0)
 			(effects
 				(font
@@ -14686,7 +14557,77 @@
 		(instances
 			(project ""
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "J9")
+					(reference "J7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Zener")
+		(at 260.35 156.21 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ac33fc9a-b1d4-43c0-a8e4-f04c23fea388")
+		(property "Reference" "D3"
+			(at 262.89 154.9399 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BZT52H-C51"
+			(at 262.89 157.4799 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
+			(at 260.35 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 260.35 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Zener diode"
+			(at 260.35 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "d9513a2d-90d9-4857-8ec4-f3fe8b96026a")
+		)
+		(pin "1"
+			(uuid "02a7cccd-b314-4fe5-a1db-597829675775")
+		)
+		(instances
+			(project "BMS_bq30z554"
+				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
+					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -14702,7 +14643,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b41bfc57-8217-4b0d-81bb-1edd1f1f1959")
-		(property "Reference" "R9"
+		(property "Reference" "R5"
 			(at 78.74 132.0799 0)
 			(effects
 				(font
@@ -14720,7 +14661,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 74.422 133.35 90)
 			(effects
 				(font
@@ -14756,7 +14697,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "R9")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -14772,7 +14713,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b659c5cb-86ad-47fa-bc7f-e9656cc2e03a")
-		(property "Reference" "R14"
+		(property "Reference" "R28"
 			(at 214.63 53.3399 0)
 			(effects
 				(font
@@ -14790,7 +14731,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 213.868 54.61 90)
 			(effects
 				(font
@@ -14826,7 +14767,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "R14")
+					(reference "R28")
 					(unit 1)
 				)
 			)
@@ -14860,7 +14801,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.5mm"
 			(at 139.7 133.35 0)
 			(effects
 				(font
@@ -14909,7 +14850,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bd8cdace-33ff-4887-94cc-fd8d4181ed85")
-		(property "Reference" "J4"
+		(property "Reference" "J9"
 			(at 276.86 100.3299 0)
 			(effects
 				(font
@@ -14927,7 +14868,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_AMASS:AMASS_XT60PW-F_1x02_P7.20mm_Horizontal"
 			(at 275.59 100.33 0)
 			(effects
 				(font
@@ -14963,7 +14904,7 @@
 		(instances
 			(project ""
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "J4")
+					(reference "J9")
 					(unit 1)
 				)
 			)
@@ -14979,7 +14920,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c4bb15d1-20f5-467d-9003-f6b9aaf4cd5b")
-		(property "Reference" "C11"
+		(property "Reference" "C15"
 			(at 180.34 100.3299 0)
 			(effects
 				(font
@@ -15033,7 +14974,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "C11")
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -15049,7 +14990,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c6e3f91a-0d5c-4691-8305-cbd950bf2143")
-		(property "Reference" "TP11"
+		(property "Reference" "TP7"
 			(at 276.86 18.7324 0)
 			(effects
 				(font
@@ -15067,7 +15008,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.5mm"
 			(at 278.13 21.59 0)
 			(effects
 				(font
@@ -15100,7 +15041,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "TP11")
+					(reference "TP7")
 					(unit 1)
 				)
 			)
@@ -15116,7 +15057,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c722d5b4-b3cd-4fc9-91d9-5d17f8435003")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR015"
 			(at 264.16 77.47 0)
 			(effects
 				(font
@@ -15166,7 +15107,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "#PWR013")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -15182,7 +15123,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c84c3e84-7722-4562-889b-50c478b8e208")
-		(property "Reference" "C3"
+		(property "Reference" "C7"
 			(at 102.87 91.4399 0)
 			(effects
 				(font
@@ -15236,7 +15177,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "C3")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -15267,7 +15208,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 30.48 31.75 0)
 			(effects
 				(font
@@ -15310,6 +15251,76 @@
 		)
 	)
 	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 121.92 172.72 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d96f1a73-261b-4e8c-b3e2-784314ccbc3f")
+		(property "Reference" "JP5"
+			(at 124.46 171.4499 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "DualR"
+			(at 124.46 173.9899 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm"
+			(at 121.92 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 121.92 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 121.92 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c9d8d1a6-6feb-47d6-b62e-5784ee2d391b")
+		)
+		(pin "2"
+			(uuid "d6daa8ec-6bc1-48dd-b20b-1951ddd5d486")
+		)
+		(instances
+			(project "BMS_bq30z554"
+				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
+					(reference "JP5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 95.25 161.29 0)
 		(unit 1)
@@ -15319,7 +15330,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "db902c82-953f-42fc-badf-31f069adac07")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR04"
 			(at 95.25 167.64 0)
 			(effects
 				(font
@@ -15369,7 +15380,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "#PWR09")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -15385,7 +15396,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dc6b19ca-8d2e-47cf-bf51-44d6e94cfe6c")
-		(property "Reference" "R2"
+		(property "Reference" "R6"
 			(at 88.9 67.31 90)
 			(effects
 				(font
@@ -15401,7 +15412,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 88.9 75.438 90)
 			(effects
 				(font
@@ -15437,7 +15448,7 @@
 		(instances
 			(project ""
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "R2")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -15471,7 +15482,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm"
 			(at 134.62 124.46 0)
 			(effects
 				(font
@@ -15522,7 +15533,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "df64c575-d0a5-4d01-bb85-e8674a322455")
-		(property "Reference" "R22"
+		(property "Reference" "R10"
 			(at 102.87 161.29 90)
 			(effects
 				(font
@@ -15538,7 +15549,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 107.188 161.29 90)
 			(effects
 				(font
@@ -15574,7 +15585,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "R22")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -15590,7 +15601,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e0088a92-5b42-4a3f-863b-4492cbf550bd")
-		(property "Reference" "R20"
+		(property "Reference" "R24"
 			(at 184.15 29.2099 0)
 			(effects
 				(font
@@ -15608,7 +15619,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 183.388 30.48 90)
 			(effects
 				(font
@@ -15644,7 +15655,84 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "R20")
+					(reference "R24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "AON:AON NMOS")
+		(at 175.26 49.53 270)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e23f46cf-5c10-4ed9-9dae-a33f45f60298")
+		(property "Reference" "Q5"
+			(at 175.26 41.91 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AON6752"
+			(at 175.26 44.45 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_DFN_QFN:AO_DFN-8-1EP_5.55x5.2mm_P1.27mm_EP4.12x4.6mm"
+			(at 161.544 52.578 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 175.26 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "20V Vds, N-Channel MOSFET, DFN-8"
+			(at 158.496 45.974 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "46497d9a-b5b7-472f-a56c-5b1949d5510f")
+		)
+		(pin "2"
+			(uuid "ef63e64c-129f-4ea3-92da-ce0d9468e890")
+		)
+		(pin "5"
+			(uuid "3b54f9df-7754-422a-a365-40ef34386b8b")
+		)
+		(pin "4"
+			(uuid "12aa7eab-11c5-4961-8f05-be9ac7ba7437")
+		)
+		(pin "1"
+			(uuid "333fbb84-b8b5-4ea9-934a-b7ca56ae0a16")
+		)
+		(instances
+			(project "BMS_bq30z554"
+				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
+					(reference "Q5")
 					(unit 1)
 				)
 			)
@@ -15660,7 +15748,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e25df57c-b66d-4b81-aa0b-a4f47b54d577")
-		(property "Reference" "J2"
+		(property "Reference" "J5"
 			(at 20.32 118.11 0)
 			(effects
 				(font
@@ -15676,7 +15764,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Amphenol:AMT0440080DB0000G"
 			(at 20.32 124.46 0)
 			(effects
 				(font
@@ -15709,7 +15797,7 @@
 		(instances
 			(project ""
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "J2")
+					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -15725,7 +15813,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e2eb9d40-9a5f-41da-b017-9a088bea035a")
-		(property "Reference" "R36"
+		(property "Reference" "R15"
 			(at 123.19 68.5799 0)
 			(effects
 				(font
@@ -15743,7 +15831,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 118.872 69.85 90)
 			(effects
 				(font
@@ -15779,105 +15867,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "R36")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Simulation_SPICE:NMOS")
-		(at 200.66 50.8 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e36d4ef1-f1ae-4471-b9fe-446954006ced")
-		(property "Reference" "Q2"
-			(at 200.66 41.91 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "AON6752"
-			(at 200.66 44.45 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 198.12 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#cha_MOSFETs"
-			(at 213.36 50.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "N-MOSFET transistor, drain/source/gate"
-			(at 200.66 50.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" "NMOS"
-			(at 217.805 50.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Type" "VDMOS"
-			(at 219.71 50.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" "1=D 2=G 3=S"
-			(at 215.9 50.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "d6fdf3bb-1317-4e07-8651-f017e11e08be")
-		)
-		(pin "3"
-			(uuid "7a0a2732-2cc2-4a94-9da7-0830541f8aa5")
-		)
-		(pin "2"
-			(uuid "f1d2cc59-0106-4b0c-bb0d-8d16baf8c680")
-		)
-		(instances
-			(project ""
-				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "Q2")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -15893,7 +15883,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e400346b-8758-4b3e-83b4-44abeecb4761")
-		(property "Reference" "R40"
+		(property "Reference" "R12"
 			(at 107.95 193.04 90)
 			(effects
 				(font
@@ -15909,7 +15899,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_Shunt_Vishay_WSK2512_6332Metric_T2.21mm"
 			(at 107.95 191.008 90)
 			(effects
 				(font
@@ -15951,7 +15941,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "R40")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -15967,7 +15957,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e74bcff5-f63c-44b3-a320-7904a2c64185")
-		(property "Reference" "#FLG02"
+		(property "Reference" "#FLG01"
 			(at 26.67 179.705 0)
 			(effects
 				(font
@@ -16017,7 +16007,7 @@
 		(instances
 			(project ""
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "#FLG02")
+					(reference "#FLG01")
 					(unit 1)
 				)
 			)
@@ -16032,7 +16022,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "e853f2ae-2d70-47d7-8d34-5b80886e30da")
-		(property "Reference" "TP6"
+		(property "Reference" "TP2"
 			(at 115.57 148.59 0)
 			(effects
 				(font
@@ -16050,7 +16040,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.5mm"
 			(at 115.57 152.4 0)
 			(effects
 				(font
@@ -16083,7 +16073,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "TP6")
+					(reference "TP2")
 					(unit 1)
 				)
 			)
@@ -16099,7 +16089,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e8f96327-a984-4202-9a86-508dfc08f90c")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR08"
 			(at 162.56 158.75 0)
 			(effects
 				(font
@@ -16149,7 +16139,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "#PWR07")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -16164,7 +16154,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "ec539720-a757-4722-8882-432bdcd85fdf")
-		(property "Reference" "TP5"
+		(property "Reference" "TP1"
 			(at 96.012 148.59 90)
 			(effects
 				(font
@@ -16182,7 +16172,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.5mm"
 			(at 105.41 147.32 0)
 			(effects
 				(font
@@ -16215,7 +16205,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "TP5")
+					(reference "TP1")
 					(unit 1)
 				)
 			)
@@ -16230,7 +16220,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "ed17552a-9b59-494e-a8e3-d74623b21c31")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR09"
 			(at 176.53 115.57 0)
 			(effects
 				(font
@@ -16280,7 +16270,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "#PWR06")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -16296,7 +16286,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f238edf6-bc34-4277-ae26-8ceaae763ebc")
-		(property "Reference" "R5"
+		(property "Reference" "R9"
 			(at 88.9 105.41 90)
 			(effects
 				(font
@@ -16312,7 +16302,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 88.9 113.538 90)
 			(effects
 				(font
@@ -16348,7 +16338,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "R5")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -16363,7 +16353,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "fa40978d-0d95-4cc7-aade-5170415e9f57")
-		(property "Reference" "TP4"
+		(property "Reference" "TP5"
 			(at 184.658 135.128 0)
 			(effects
 				(font
@@ -16381,7 +16371,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.5mm"
 			(at 189.23 142.24 0)
 			(effects
 				(font
@@ -16414,7 +16404,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "TP4")
+					(reference "TP5")
 					(unit 1)
 				)
 			)
@@ -16430,7 +16420,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fac5db3c-1656-4ab5-9f89-ab11167c3d25")
-		(property "Reference" "C12"
+		(property "Reference" "C14"
 			(at 151.13 144.7799 0)
 			(effects
 				(font
@@ -16484,7 +16474,7 @@
 		(instances
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "C12")
+					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -16500,7 +16490,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fbb2a525-e11a-4540-9c6a-00096afc2b01")
-		(property "Reference" "F3"
+		(property "Reference" "F1"
 			(at 62.23 13.97 90)
 			(effects
 				(font
@@ -16516,7 +16506,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LittleFuse:ITV9550"
 			(at 62.23 20.32 0)
 			(effects
 				(font
@@ -16555,105 +16545,7 @@
 		(instances
 			(project ""
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "F3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Simulation_SPICE:NMOS")
-		(at 142.24 60.96 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ff15fd60-54a7-4a86-9d17-8412f45b473b")
-		(property "Reference" "Q11"
-			(at 142.24 52.07 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "AON6752"
-			(at 142.24 54.61 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 139.7 55.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#cha_MOSFETs"
-			(at 154.94 60.96 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "N-MOSFET transistor, drain/source/gate"
-			(at 142.24 60.96 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" "NMOS"
-			(at 159.385 60.96 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Type" "VDMOS"
-			(at 161.29 60.96 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" "1=D 2=G 3=S"
-			(at 157.48 60.96 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "b9f04309-0dac-4769-8c49-3b3703f927ae")
-		)
-		(pin "3"
-			(uuid "48558f03-ad34-4571-8f9d-25db49d6f669")
-		)
-		(pin "2"
-			(uuid "45742b2f-1887-447a-b12c-5cb5e279c4a7")
-		)
-		(instances
-			(project "BMS_bq30z554"
-				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "Q11")
+					(reference "F1")
 					(unit 1)
 				)
 			)
