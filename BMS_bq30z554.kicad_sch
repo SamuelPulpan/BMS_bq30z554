@@ -2742,339 +2742,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "LittleFuse:ITV5432"
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "F"
-				(at 5.588 5.842 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "ITV5432_0_1"
-				(polyline
-					(pts
-						(xy -8.89 0) (xy -8.128 0.762)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -6.604 -0.762) (xy -8.128 0.762)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -5.08 0.762) (xy -6.604 -0.762)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -5.08 0.762) (xy -3.556 -0.762)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.556 -0.762) (xy -2.794 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "ITV5432_1_1"
-				(polyline
-					(pts
-						(xy -2.794 0) (xy 0 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 8.89) (xy 0 7.62)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 7.62)
-					(mid 1.27 6.35)
-					(end 0 5.08)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 2.54)
-					(mid -1.27 3.81)
-					(end 0 5.08)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0 0.254) (xy 0 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 0)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type color)
-						(color 0 0 0 0)
-					)
-				)
-				(arc
-					(start 0 -5.08)
-					(mid -1.27 -3.81)
-					(end 0 -2.54)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 -5.08)
-					(mid 1.27 -6.35)
-					(end 0 -7.62)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -8.89) (xy 0 -7.62)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 8.89 0) (xy 0 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin input line
-					(at -11.43 0 0)
-					(length 2.54)
-					(name "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 0 11.43 270)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 0 -11.43 90)
-					(length 2.54)
-					(name "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 11.43 0 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "LittleFuse:ITV9550"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -4880,12 +4547,6 @@
 		(uuid "40985d41-bf62-4fe8-88d2-cd2a2a376aee")
 	)
 	(junction
-		(at 116.84 48.26)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "419ab280-b172-4aa5-a061-33a8069561d2")
-	)
-	(junction
 		(at 99.06 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4896,12 +4557,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "42a46191-e5b3-43ec-89c5-fd320ca7369e")
-	)
-	(junction
-		(at 73.66 48.26)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "42b8ff96-5ded-40ac-be7e-063601e66aff")
 	)
 	(junction
 		(at 191.77 48.26)
@@ -5123,10 +4778,6 @@
 		(at 105.41 22.86)
 		(uuid "411a0c55-9740-4065-ac4b-dc8e45dab024")
 	)
-	(no_connect
-		(at 85.09 36.83)
-		(uuid "58e013b4-124d-460d-aa67-d305dce53297")
-	)
 	(wire
 		(pts
 			(xy 247.65 163.83) (xy 247.65 162.56)
@@ -5276,16 +4927,6 @@
 			(type default)
 		)
 		(uuid "112aade7-26aa-4629-9b8b-445d2e531e1a")
-	)
-	(wire
-		(pts
-			(xy 116.84 34.29) (xy 116.84 48.26)
-		)
-		(stroke
-			(width 0.635)
-			(type default)
-		)
-		(uuid "131a20b4-053e-4c45-8b63-e34e9a565778")
 	)
 	(wire
 		(pts
@@ -6161,7 +5802,7 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 31.75) (xy 69.85 31.75)
+			(xy 85.09 59.69) (xy 92.71 59.69)
 		)
 		(stroke
 			(width 0)
@@ -6271,16 +5912,6 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 45.72) (xy 105.41 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "832ad723-f320-4712-ac73-d696b1153e8a")
-	)
-	(wire
-		(pts
 			(xy 114.3 66.04) (xy 120.65 66.04)
 		)
 		(stroke
@@ -6318,16 +5949,6 @@
 			(type default)
 		)
 		(uuid "897bd130-e150-4ee0-90c8-88f64d327bdc")
-	)
-	(wire
-		(pts
-			(xy 93.98 34.29) (xy 73.66 34.29)
-		)
-		(stroke
-			(width 0.635)
-			(type default)
-		)
-		(uuid "89d0cab6-05a6-4538-b952-66cb87589cfe")
 	)
 	(wire
 		(pts
@@ -6381,7 +6002,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 48.26) (xy 149.86 48.26)
+			(xy 96.52 48.26) (xy 149.86 48.26)
 		)
 		(stroke
 			(width 0.635)
@@ -6522,16 +6143,6 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 59.69) (xy 85.09 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a169fdda-a2c7-4a2e-8fa7-7553df9ce8b7")
-	)
-	(wire
-		(pts
 			(xy 121.92 185.42) (xy 121.92 176.53)
 		)
 		(stroke
@@ -6642,7 +6253,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 48.26) (xy 50.8 48.26)
+			(xy 50.8 48.26) (xy 73.66 48.26)
 		)
 		(stroke
 			(width 0.635)
@@ -6712,16 +6323,6 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 63.5) (xy 87.63 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b050af5f-75ee-4d0f-9da0-6ef308c032d9")
-	)
-	(wire
-		(pts
 			(xy 262.89 114.3) (xy 270.51 114.3)
 		)
 		(stroke
@@ -6782,16 +6383,6 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 34.29) (xy 73.66 48.26)
-		)
-		(stroke
-			(width 0.635)
-			(type default)
-		)
-		(uuid "b91ca460-e246-4eaf-81a3-6af2edfea4a5")
-	)
-	(wire
-		(pts
 			(xy 162.56 142.24) (xy 172.72 142.24)
 		)
 		(stroke
@@ -6830,16 +6421,6 @@
 			(type default)
 		)
 		(uuid "bc31701e-6d06-4bfd-ad29-6e3a5ea06a49")
-	)
-	(wire
-		(pts
-			(xy 46.99 20.32) (xy 50.8 20.32)
-		)
-		(stroke
-			(width 0.635)
-			(type default)
-		)
-		(uuid "bc4a4463-8640-4a4b-855e-988dbb0cf576")
 	)
 	(wire
 		(pts
@@ -6941,16 +6522,6 @@
 			(color 137 174 255 1)
 		)
 		(uuid "c292288c-efe9-426b-bd9f-981dddb8a6d4")
-	)
-	(wire
-		(pts
-			(xy 116.84 48.26) (xy 96.52 48.26)
-		)
-		(stroke
-			(width 0.635)
-			(type default)
-		)
-		(uuid "c49ef677-583e-420f-9aa3-f6f3dfa8e1d5")
 	)
 	(wire
 		(pts
@@ -7334,16 +6905,6 @@
 			(type default)
 		)
 		(uuid "f1abdba8-05d9-4804-afff-979b67553598")
-	)
-	(wire
-		(pts
-			(xy 73.66 20.32) (xy 80.01 20.32)
-		)
-		(stroke
-			(width 0.635)
-			(type default)
-		)
-		(uuid "f1df77df-8b89-4381-8b48-cb146c7c2c9c")
 	)
 	(wire
 		(pts
@@ -8123,28 +7684,6 @@
 		)
 		(uuid "839008c7-9093-434a-9450-a03363fe0f7b")
 	)
-	(label "B+"
-		(at 46.99 20.32 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "856f48b1-1e99-4322-82d6-9d64f8d8a81e")
-		(property "Netclass" "P+"
-			(at 46.99 21.59 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
 	(label "VCC"
 		(at 264.16 27.94 0)
 		(effects
@@ -8357,16 +7896,6 @@
 			)
 		)
 	)
-	(label "FU"
-		(at 105.41 53.34 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b54425cc-36d5-45ef-82c7-70d661d3b9c3")
-	)
 	(label "1P"
 		(at 38.1 111.76 0)
 		(effects
@@ -8506,7 +8035,7 @@
 		)
 	)
 	(label "BF+"
-		(at 80.01 20.32 180)
+		(at 102.87 48.26 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8516,7 +8045,7 @@
 		)
 		(uuid "de58c50d-25b2-45ec-b8d5-dd7a2cabca92")
 		(property "Netclass" "P+"
-			(at 80.01 21.59 0)
+			(at 102.87 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8528,17 +8057,7 @@
 		)
 	)
 	(label "FU"
-		(at 87.63 63.5 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "e2b3f905-5336-4626-87fe-cccdd353448f")
-	)
-	(label "FU"
-		(at 69.85 31.75 180)
+		(at 92.71 59.69 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10756,152 +10275,6 @@
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
 					(reference "J1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "LittleFuse:ITV5432")
-		(at 105.41 34.29 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "4656e279-4f3f-4a05-99f5-f8bd1eafda9c")
-		(property "Reference" "F3"
-			(at 113.538 28.194 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "ITV5432L1430"
-			(at 113.538 30.734 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LittleFuse:ITV5432"
-			(at 105.41 34.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 105.41 34.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 105.41 34.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "4"
-			(uuid "666b27d5-64ae-45ba-b792-958744d6b2c2")
-		)
-		(pin "1"
-			(uuid "a6956586-9d5c-4249-ae28-2082758adbd6")
-		)
-		(pin "3"
-			(uuid "541c4aa1-4e07-47fe-a679-77504a57a807")
-		)
-		(pin "2"
-			(uuid "b608abe3-7f5f-4476-8e55-0a9b270d4ba0")
-		)
-		(instances
-			(project "BMS_bq30z554"
-				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "F3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "LittleFuse:ITV5432")
-		(at 85.09 48.26 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "4b5ab28e-3a27-49a1-a823-956c83527291")
-		(property "Reference" "F2"
-			(at 94.234 42.418 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "ITV5432L1430"
-			(at 94.234 44.958 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LittleFuse:ITV5432"
-			(at 85.09 48.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 85.09 48.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 85.09 48.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "4"
-			(uuid "69cdffe2-00fd-4547-b3ec-00efd922f4fc")
-		)
-		(pin "1"
-			(uuid "0372a625-a9f6-4e23-8ffc-625bbf6015ee")
-		)
-		(pin "3"
-			(uuid "869b5252-c994-49fa-921b-4590dc5f1354")
-		)
-		(pin "2"
-			(uuid "3c4fae0e-e374-4000-bb6a-5d788d884d4e")
-		)
-		(instances
-			(project ""
-				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f"
-					(reference "F2")
 					(unit 1)
 				)
 			)
@@ -16482,7 +15855,7 @@
 	)
 	(symbol
 		(lib_id "LittleFuse:ITV9550")
-		(at 62.23 20.32 90)
+		(at 85.09 48.26 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -16491,7 +15864,7 @@
 		(fields_autoplaced yes)
 		(uuid "fbb2a525-e11a-4540-9c6a-00096afc2b01")
 		(property "Reference" "F1"
-			(at 62.23 13.97 90)
+			(at 85.09 41.91 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16499,7 +15872,7 @@
 			)
 		)
 		(property "Value" "ITV9550L1460"
-			(at 62.23 16.51 90)
+			(at 85.09 44.45 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16507,7 +15880,7 @@
 			)
 		)
 		(property "Footprint" "LittleFuse:ITV9550"
-			(at 62.23 20.32 0)
+			(at 85.09 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16516,7 +15889,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 62.23 20.32 0)
+			(at 85.09 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16525,7 +15898,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 62.23 20.32 0)
+			(at 85.09 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)

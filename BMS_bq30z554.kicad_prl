@@ -88,16 +88,16 @@
       9
     ],
     "col_widths": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      68
     ],
     "custom_group_rules": [],
     "expanded_rows": [],
@@ -116,7 +116,19 @@
     "files": [
       {
         "name": "BMS_bq30z554.kicad_sch",
-        "open": true,
+        "open": false,
+        "window": {
+          "display": 1,
+          "maximized": true,
+          "pos_x": -8,
+          "pos_y": 22,
+          "size_x": 1936,
+          "size_y": 1066
+        }
+      },
+      {
+        "name": "BMS_bq30z554.kicad_pcb",
+        "open": false,
         "window": {
           "display": 1,
           "maximized": true,
