@@ -880,7 +880,7 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
-			(property "Reference" "U"
+			(property "Reference" "U2"
 				(at 22.86 10.16 0)
 				(effects
 					(font
@@ -896,7 +896,7 @@
 					)
 				)
 			)
-			(property "Footprint" "DBT30_TEX"
+			(property "Footprint" "bq30z554:DBT30_TEX"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1450,78 +1450,6 @@
 						)
 					)
 				)
-				(pin no_connect line
-					(at 45.72 -25.4 180)
-					(length 7.62)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "20"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at 45.72 -27.94 180)
-					(length 7.62)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "19"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at 45.72 -30.48 180)
-					(length 7.62)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "18"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at 45.72 -33.02 180)
-					(length 7.62)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "17"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
 				(pin bidirectional line
 					(at 45.72 -35.56 180)
 					(length 7.62)
@@ -1541,99 +1469,72 @@
 					)
 				)
 			)
-			(embedded_fonts no)
-		)
-		(symbol "power:GND"
-			(power)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "#PWR"
-				(at 0 -6.35 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Value" "GND"
-				(at 0 -3.81 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "GND_0_1"
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "GND_1_1"
+			(symbol "BQ30Z554DBT-R1_1_1"
 				(pin power_in line
-					(at 0 0 270)
-					(length 0)
-					(name "~"
+					(at 45.72 -25.4 180)
+					(length 7.62)
+					(name "NC"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "1"
+					(number "20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 45.72 -27.94 180)
+					(length 7.62)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 45.72 -30.48 180)
+					(length 7.62)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 45.72 -33.02 180)
+					(length 7.62)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1931,6 +1832,19 @@
 		)
 		(uuid 4a2467a8-7156-475d-a4c9-9c90b947efb6)
 	)
+	(text "Place nearest to IC"
+		(exclude_from_sim no)
+		(at 196.596 76.2 0)
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.4)
+				(bold yes)
+				(color 255 56 81 1)
+			)
+		)
+		(uuid "ad99249d-babd-47ac-8ce9-3d815bc73904")
+	)
 	(text "External passive balancer\n 0.1A @ 4.2 V"
 		(exclude_from_sim no)
 		(at 38.608 81.026 0)
@@ -1940,6 +1854,12 @@
 			)
 		)
 		(uuid "ae332808-ddde-42c5-8508-5a3334e17fc4")
+	)
+	(junction
+		(at 162.56 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0080e3f6-f7a4-40a6-87dc-3ced324dba0d")
 	)
 	(junction
 		(at 179.07 123.19)
@@ -1970,6 +1890,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "755d995e-7440-47bb-970c-e2a5130d697f")
+	)
+	(junction
+		(at 162.56 86.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7e2d4126-db79-4029-8a6e-df57b501f734")
 	)
 	(junction
 		(at 36.83 127)
@@ -2008,6 +1934,12 @@
 		(uuid "dbcb5e5e-0f8f-410e-8485-9445e50526ac")
 	)
 	(junction
+		(at 162.56 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ec259624-dc16-41f1-aa3b-2f199d7cf490")
+	)
+	(junction
 		(at 41.91 35.56)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2026,6 +1958,16 @@
 			(type default)
 		)
 		(uuid "0304bbcb-82e8-46c0-a557-acfe47dffac0")
+	)
+	(wire
+		(pts
+			(xy 162.56 81.28) (xy 162.56 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "03f9bedf-3729-45d2-9bea-ebd204b11655")
 	)
 	(wire
 		(pts
@@ -2369,6 +2311,16 @@
 	)
 	(wire
 		(pts
+			(xy 162.56 83.82) (xy 162.56 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59d54dff-95b4-449b-8260-d27d6a9595ae")
+	)
+	(wire
+		(pts
 			(xy 44.45 133.35) (xy 50.8 133.35)
 		)
 		(stroke
@@ -2519,6 +2471,16 @@
 	)
 	(wire
 		(pts
+			(xy 162.56 88.9) (xy 168.91 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a2e5b16-0a6d-4461-8023-14bf2fae27c2")
+	)
+	(wire
+		(pts
 			(xy 44.45 113.03) (xy 50.8 113.03)
 		)
 		(stroke
@@ -2576,16 +2538,6 @@
 			(type default)
 		)
 		(uuid "981dea78-385d-47b6-8742-52899b4be24b")
-	)
-	(wire
-		(pts
-			(xy 162.56 81.28) (xy 162.56 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9cb9d50f-cc95-46bf-a30d-7bd7bb0e619d")
 	)
 	(wire
 		(pts
@@ -2749,6 +2701,16 @@
 	)
 	(wire
 		(pts
+			(xy 162.56 86.36) (xy 162.56 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2c2cf57-9021-439f-a1f0-61b3d1b54518")
+	)
+	(wire
+		(pts
 			(xy 162.56 73.66) (xy 173.99 73.66)
 		)
 		(stroke
@@ -2816,16 +2778,6 @@
 			(type default)
 		)
 		(uuid "f14d05cf-9e14-4609-95ea-ebd6c0c38e6b")
-	)
-	(wire
-		(pts
-			(xy 162.56 88.9) (xy 168.91 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f43f3e1b-11f3-42cd-8d26-703a5bda70cc")
 	)
 	(wire
 		(pts
@@ -4052,6 +4004,72 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GNDS")
+		(at 168.91 88.9 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0ea70397-4056-45d2-9be6-c4e1b1a70252")
+		(property "Reference" "#PWR019"
+			(at 168.91 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GNDS"
+			(at 168.91 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 168.91 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 168.91 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDS\" , signal ground"
+			(at 168.91 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b0b8132f-223a-49e1-a73a-a352801c151c")
+		)
+		(instances
+			(project "BMS_bq30z554"
+				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f/2d8357f4-77cb-4de4-81d6-9e9c5bc64c8e"
+					(reference "#PWR019")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 153.67 123.19 90)
 		(unit 1)
@@ -4113,72 +4131,6 @@
 			(project "BMS_bq30z554"
 				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f/2d8357f4-77cb-4de4-81d6-9e9c5bc64c8e"
 					(reference "R40")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 168.91 88.9 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2cd5b61f-9357-4759-9a0a-ee7794ce077b")
-		(property "Reference" "#PWR019"
-			(at 168.91 95.25 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 168.91 93.98 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 168.91 88.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 168.91 88.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 168.91 88.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "d1695bc2-4343-4dfa-a5f1-e8d1a3c1d2c9")
-		)
-		(instances
-			(project "BMS_bq30z554"
-				(path "/15669f0b-0baa-4be2-83d1-d169b9385c1f/2d8357f4-77cb-4de4-81d6-9e9c5bc64c8e"
-					(reference "#PWR019")
 					(unit 1)
 				)
 			)

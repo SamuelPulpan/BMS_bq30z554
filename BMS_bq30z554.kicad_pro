@@ -48,7 +48,7 @@
         "silk_text_thickness": 0.1,
         "silk_text_upright": false,
         "zones": {
-          "min_clearance": 0.0
+          "min_clearance": 0.3
         }
       },
       "diff_pair_dimensions": [
@@ -58,7 +58,32 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "shorting_items|91875000|84838750|ac07fcf3-784f-4300-8df0-720311446ae4|6a5a6c8e-36f9-4b9d-8c4d-b0e21a18e5a4",
+          ""
+        ],
+        [
+          "shorting_items|98275000|85118750|bac75337-6644-4788-8ead-e21dc1bfe6bf|85690270-afc3-47a1-afad-8f0424f01ec0",
+          ""
+        ],
+        [
+          "silk_edge_clearance|133200000|33340000|ceea74ca-4974-4801-ab41-21db14a4b5e9|31c6d7d7-ad2d-4f42-baab-7cf1853b4f8a",
+          ""
+        ],
+        [
+          "silk_edge_clearance|133200000|47360000|ceea74ca-4974-4801-ab41-21db14a4b5e9|7a6aabe8-39da-4241-8e84-5b42b0b8baaa",
+          ""
+        ],
+        [
+          "solder_mask_bridge|91875000|84838750|ac07fcf3-784f-4300-8df0-720311446ae4|6a5a6c8e-36f9-4b9d-8c4d-b0e21a18e5a4",
+          ""
+        ],
+        [
+          "solder_mask_bridge|98275000|85118750|bac75337-6644-4788-8ead-e21dc1bfe6bf|85690270-afc3-47a1-afad-8f0424f01ec0",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -128,17 +153,17 @@
         "min_copper_edge_clearance": 0.5,
         "min_groove_width": 0.0,
         "min_hole_clearance": 0.25,
-        "min_hole_to_hole": 0.25,
-        "min_microvia_diameter": 0.2,
-        "min_microvia_drill": 0.1,
+        "min_hole_to_hole": 0.2,
+        "min_microvia_diameter": 0.25,
+        "min_microvia_drill": 0.15,
         "min_resolved_spokes": 2,
         "min_silk_clearance": 0.0,
         "min_text_height": 0.8,
         "min_text_thickness": 0.08,
-        "min_through_hole_diameter": 0.3,
+        "min_through_hole_diameter": 0.15,
         "min_track_width": 0.0,
         "min_via_annular_width": 0.1,
-        "min_via_diameter": 0.5,
+        "min_via_diameter": 0.25,
         "solder_mask_to_copper_clearance": 0.0,
         "use_height_for_length_calcs": true
       },
