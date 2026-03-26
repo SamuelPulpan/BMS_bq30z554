@@ -5377,6 +5377,42 @@
 			(embedded_fonts no)
 		)
 	)
+	(circle
+		(center 54.61 36.322)
+		(radius 3.5287)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 6a680a6c-e469-49cc-9e62-995a05544ea7)
+	)
+	(circle
+		(center 55.88 35.052)
+		(radius 0.635)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 7b2ae630-abfb-4afa-84ef-5f1598186e5a)
+	)
+	(circle
+		(center 53.34 35.56)
+		(radius 0.635)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid b11ef026-1c7c-4180-adca-a660f876f646)
+	)
 	(text "GNDPWRP - stands for pack\nGNDPWR - stands for battery\n\nJP4 - disables 4Wire sens, \nJP6 - Enables 4 wire sens, do not forget to connect GND"
 		(exclude_from_sim no)
 		(at 77.978 17.78 0)
@@ -6339,6 +6375,16 @@
 			(type default)
 		)
 		(uuid "43b8616f-3551-410d-9f29-924b54602bb8")
+	)
+	(polyline
+		(pts
+			(xy 54.356 36.83) (xy 54.864 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45b2e214-c1c8-486a-a637-034f522017fe")
 	)
 	(wire
 		(pts
@@ -7443,6 +7489,16 @@
 		)
 		(uuid "b3e54d53-82a0-4aae-9d81-d215cc491bcd")
 	)
+	(polyline
+		(pts
+			(xy 52.578 38.1) (xy 55.118 38.862)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b550d9d2-7b05-4ee1-8b63-6be6b30daf31")
+	)
 	(wire
 		(pts
 			(xy 19.05 36.83) (xy 21.59 36.83)
@@ -7996,6 +8052,16 @@
 		)
 		(uuid "f0b09b2e-6fb9-48e8-affa-d9fe20bec739")
 	)
+	(polyline
+		(pts
+			(xy 55.118 38.862) (xy 56.388 37.846)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f14212d0-7eeb-46ad-bc0f-c528c7c2ca48")
+	)
 	(wire
 		(pts
 			(xy 241.3 110.49) (xy 250.19 110.49)
@@ -8138,7 +8204,7 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 35.56) (xy 243.84 40.64)
+			(xy 243.84 35.56) (xy 243.84 43.18)
 		)
 		(stroke
 			(width 0)
@@ -9133,7 +9199,7 @@
 		(uuid "b078b237-f003-41d3-9f26-64536ba6413b")
 	)
 	(label "Gpro1"
-		(at 243.84 40.64 90)
+		(at 243.84 43.18 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13374,7 +13440,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2N7002k(TBD)"
+		(property "Value" "2N7002k"
 			(at 222.25 61.5314 0)
 			(effects
 				(font
@@ -17551,16 +17617,15 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 60.96 29.21 0)
+		(at 62.23 29.21 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "e4d43ae2-4b09-4f7c-8bbe-612664523b92")
 		(property "Reference" "H1"
-			(at 63.5 27.9399 0)
+			(at 64.77 27.9399 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17569,7 +17634,7 @@
 			)
 		)
 		(property "Value" "M2.5"
-			(at 63.5 30.4799 0)
+			(at 64.77 30.4799 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17578,7 +17643,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
-			(at 60.96 29.21 0)
+			(at 62.23 29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17587,7 +17652,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 60.96 29.21 0)
+			(at 62.23 29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17596,7 +17661,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 60.96 29.21 0)
+			(at 62.23 29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
